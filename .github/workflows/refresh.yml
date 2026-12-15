@@ -2,7 +2,7 @@ name: refresh-spinneys
 
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -15,6 +15,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
 
@@ -34,54 +35,44 @@ jobs:
           if not KEY:
               sys.exit("PRICELENS_KEY secret is missing")
 
+          # 16 terms, 1 search + 3 market calls each = 64 calls per run.
+          # Every 3 hours keeps the day under the 1,000 call trial limit.
           TERMS = [
-              "لبن", "جبنة", "زبادي", "بيض", "زيت", "سكر", "أرز", "مكرونة",
-              "دقيق", "شاي", "قهوة", "مياه", "عصير", "صابون", "منظف", "شامبو",
-              "فراخ", "لحمة", "سمنة", "عسل", "تونة", "بسكويت", "شيبسي", "معلبات",
+              "milk", "cheese", "eggs", "oil", "sugar", "rice", "pasta", "flour",
+              "tea", "water", "juice", "chicken", "tuna", "biscuits", "soap", "detergent",
           ]
+          PER_TERM = 3
 
           def get(path):
               req = urllib.request.Request(
                   BASE + path,
                   headers={"Authorization": "Bearer " + KEY, "Accept": "application/json"},
               )
-              with urllib.request.urlopen(req, timeout=30) as r:
+              with urllib.request.urlopen(req, timeout=75) as r:
                   return json.loads(r.read().decode("utf-8"))
 
-          def first_list(obj, names):
-              if isinstance(obj, list):
-                  return obj
-              for n in names:
-                  v = obj.get(n) if isinstance(obj, dict) else None
-                  if isinstance(v, list):
-                      return v
-              return []
-
           def spinneys_offer(market):
-              cands = []
-              for n in ("offers", "market", "stores", "listings", "prices", "offers_by_store"):
-                  cands += first_list(market, [n])
-              for o in cands:
-                  blob = (str(o.get("retailer_slug", "")) + " " + str(o.get("retailer", ""))).lower()
-                  if "spinneys" in blob:
-                      return o
+              data = market.get("data") or {}
+              for c in data.get("competitors") or []:
+                  if str(c.get("retailer_slug", "")).lower() == "spinneys":
+                      return c
               return None
 
           items = {}
           for term in TERMS:
               try:
-                  data = get("/search?q=" + urllib.parse.quote(term))
+                  data = (get("/search?q=" + urllib.parse.quote(term)).get("data") or {})
               except Exception as e:
-                  print("search failed:", term, e)
+                  print("search failed:", term, e, flush=True)
                   continue
-              for p in first_list(data, ["products", "results", "items", "data"])[:8]:
-                  pid = p.get("id") or p.get("product_id") or p.get("slug")
+              for p in (data.get("results") or [])[:PER_TERM]:
+                  pid = p.get("id")
                   if not pid or pid in items:
                       continue
                   try:
-                      market = get("/products/%s/market?days=90" % urllib.parse.quote(str(pid)))
+                      market = get("/products/%s/market?days=90" % pid)
                   except Exception as e:
-                      print("market failed:", pid, e)
+                      print("market failed:", pid, e, flush=True)
                       continue
                   offer = spinneys_offer(market)
                   if not offer:
@@ -99,7 +90,8 @@ jobs:
                       "last_seen": offer.get("last_seen"),
                       "link": offer.get("link"),
                   }
-                  time.sleep(0.2)
+                  time.sleep(0.3)
+              time.sleep(0.3)
 
           out = {
               "generated_at": datetime.datetime.now(datetime.timezone.utc)
@@ -107,7 +99,7 @@ jobs:
               .replace("+00:00", "Z"),
               "store": "Spinneys",
               "terms": TERMS,
-              "items": list(items.values()),
+              "items": sorted(items.values(), key=lambda i: (i["title_ar"] or i["title"])),
           }
           os.makedirs("data", exist_ok=True)
           with open("data/latest.json", "w", encoding="utf-8") as f:
