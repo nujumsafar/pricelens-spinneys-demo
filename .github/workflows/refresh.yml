@@ -1,0 +1,124 @@
+name: refresh-spinneys
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-spinneys
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pull Spinneys offers from PriceLens
+        env:
+          PRICELENS_KEY: ${{ secrets.PRICELENS_KEY }}
+        run: |
+          python - <<'PY'
+          import json, os, sys, time, urllib.request, urllib.parse, datetime
+
+          BASE = "https://pricelens.store/api/v1/partner"
+          KEY = os.environ.get("PRICELENS_KEY", "").strip()
+          if not KEY:
+              sys.exit("PRICELENS_KEY secret is missing")
+
+          TERMS = [
+              "لبن", "جبنة", "زبادي", "بيض", "زيت", "سكر", "أرز", "مكرونة",
+              "دقيق", "شاي", "قهوة", "مياه", "عصير", "صابون", "منظف", "شامبو",
+              "فراخ", "لحمة", "سمنة", "عسل", "تونة", "بسكويت", "شيبسي", "معلبات",
+          ]
+
+          def get(path):
+              req = urllib.request.Request(
+                  BASE + path,
+                  headers={"Authorization": "Bearer " + KEY, "Accept": "application/json"},
+              )
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  return json.loads(r.read().decode("utf-8"))
+
+          def first_list(obj, names):
+              if isinstance(obj, list):
+                  return obj
+              for n in names:
+                  v = obj.get(n) if isinstance(obj, dict) else None
+                  if isinstance(v, list):
+                      return v
+              return []
+
+          def spinneys_offer(market):
+              cands = []
+              for n in ("offers", "market", "stores", "listings", "prices", "offers_by_store"):
+                  cands += first_list(market, [n])
+              for o in cands:
+                  blob = (str(o.get("retailer_slug", "")) + " " + str(o.get("retailer", ""))).lower()
+                  if "spinneys" in blob:
+                      return o
+              return None
+
+          items = {}
+          for term in TERMS:
+              try:
+                  data = get("/search?q=" + urllib.parse.quote(term))
+              except Exception as e:
+                  print("search failed:", term, e)
+                  continue
+              for p in first_list(data, ["products", "results", "items", "data"])[:8]:
+                  pid = p.get("id") or p.get("product_id") or p.get("slug")
+                  if not pid or pid in items:
+                      continue
+                  try:
+                      market = get("/products/%s/market?days=90" % urllib.parse.quote(str(pid)))
+                  except Exception as e:
+                      print("market failed:", pid, e)
+                      continue
+                  offer = spinneys_offer(market)
+                  if not offer:
+                      continue
+                  items[pid] = {
+                      "id": pid,
+                      "title": p.get("title") or "",
+                      "title_ar": p.get("title_ar") or "",
+                      "brand": p.get("brand") or "",
+                      "image_url": p.get("image_url") or "",
+                      "price": offer.get("price"),
+                      "advertised_price": offer.get("advertised_price"),
+                      "in_stock": offer.get("in_stock"),
+                      "stock_qty": offer.get("stock_qty"),
+                      "last_seen": offer.get("last_seen"),
+                      "link": offer.get("link"),
+                  }
+                  time.sleep(0.2)
+
+          out = {
+              "generated_at": datetime.datetime.now(datetime.timezone.utc)
+              .isoformat(timespec="seconds")
+              .replace("+00:00", "Z"),
+              "store": "Spinneys",
+              "terms": TERMS,
+              "items": list(items.values()),
+          }
+          os.makedirs("data", exist_ok=True)
+          with open("data/latest.json", "w", encoding="utf-8") as f:
+              json.dump(out, f, ensure_ascii=False, indent=1)
+          print("items:", len(out["items"]))
+          PY
+
+      - name: Commit snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json
+          git diff --staged --quiet || git commit -m "refresh spinneys snapshot"
+          git push
