@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تجربة PriceLens — أسعار سبينس</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --ink:#12161c; --muted:#68717f;
+    --line:#e3e6ea; --accent:#0f7a4d; --accent-soft:#e6f4ec;
+    --warn:#a2400a; --warn-soft:#fdf0e6; --bad:#a3122b; --bad-soft:#fbe9ec;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI","Noto Kufi Arabic","Helvetica Neue",Tahoma,Arial,sans-serif;
+    line-height:1.7; font-size:16px;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:28px 18px 64px}
+  header h1{font-size:24px; margin:0 0 6px; letter-spacing:-.2px}
+  header p{margin:0; color:var(--muted); font-size:14px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; margin-top:18px}
+  label{display:block; font-size:13px; color:var(--muted); margin-bottom:6px}
+  input[type=password],input[type=text]{
+    width:100%; padding:11px 13px; border:1px solid var(--line); border-radius:10px;
+    font:inherit; background:#fff; color:inherit;
+  }
+  input:focus{outline:2px solid var(--accent-soft); border-color:var(--accent)}
+  button{
+    font:inherit; border:1px solid var(--line); background:#fff; color:var(--ink);
+    padding:10px 16px; border-radius:10px; cursor:pointer;
+  }
+  button:hover{border-color:#c9ced6}
+  button.primary{background:var(--accent); border-color:var(--accent); color:#fff; font-weight:600}
+  button.primary:disabled{opacity:.55; cursor:default}
+  button.ghost{background:transparent; border-color:transparent; color:var(--muted); padding:6px 8px}
+  .row{display:flex; gap:10px; align-items:center}
+  .row > input{flex:1}
+  .hint{font-size:12.5px; color:var(--muted); margin:10px 0 0}
+  .hint a{color:var(--accent)}
+  .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px}
+  .chip{font-size:13px; padding:6px 12px; border-radius:999px; background:#f1f3f6; border:1px solid var(--line); cursor:pointer}
+  .chip:hover{background:#e9edf2}
+  #status{margin-top:14px; font-size:14px; min-height:22px; color:var(--muted)}
+  .msg{padding:12px 14px; border-radius:10px; font-size:14px; margin-top:14px}
+  .msg.warn{background:var(--warn-soft); color:var(--warn); border:1px solid #f3d9c6}
+  .msg.bad{background:var(--bad-soft); color:var(--bad); border:1px solid #f0ccd3}
+  .item{display:flex; gap:14px; padding:16px 0; border-top:1px solid var(--line)}
+  .item:first-child{border-top:0}
+  .thumb{width:64px; height:64px; flex:0 0 64px; border-radius:10px; background:#f1f3f6; object-fit:contain}
+  .item .body{flex:1; min-width:0}
+  .name{font-weight:600; margin:0 0 4px; font-size:15px; overflow-wrap:anywhere}
+  .meta{font-size:12.5px; color:var(--muted)}
+  .price{font-size:19px; font-weight:700; letter-spacing:-.3px}
+  .badge{display:inline-block; font-size:12px; padding:2px 9px; border-radius:999px; margin-inline-start:8px; vertical-align:2px; font-weight:400}
+  .in{background:var(--accent-soft); color:var(--accent)}
+  .out{background:var(--bad-soft); color:var(--bad)}
+  .unk{background:#eef0f3; color:var(--muted)}
+  .buy{font-size:13px; color:var(--accent); text-decoration:none; border:1px solid var(--accent-soft); padding:6px 12px; border-radius:9px; white-space:nowrap}
+  .buy:hover{background:var(--accent-soft)}
+  .side{display:flex; flex-direction:column; align-items:flex-end; gap:8px}
+  footer{margin-top:26px; font-size:12px; color:var(--muted); text-align:center}
+  [hidden]{display:none !important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>أسعار سبينس لحظة بلحظة</h1>
+    <p>صفحة تجربة صغيرة على واجهة PriceLens. ابحث عن منتج وشوف سعره ومخزونه عند سبينس وآخر مرة اتقرأ فيها.</p>
+  </header>
+
+  <section class="card" id="keyCard" hidden>
+    <label for="key">مفتاح PriceLens</label>
+    <div class="row">
+      <input id="key" type="password" autocomplete="off" spellcheck="false" placeholder="pl_live_...">
+      <button class="primary" id="saveKey">حفظ</button>
+    </div>
+    <p class="hint">
+      المفتاح بيتحفظ في المتصفح بتاعك بس (localStorage) ومش بيتبعت لأي حاجة غير PriceLens.
+      مفيش مفتاح؟ <a href="https://pricelens.store/en/developers" target="_blank" rel="noopener">التجربة المجانية ٧ أيام من هنا</a>.
+    </p>
+    <p class="hint" id="keyState"></p>
+  </section>
+
+  <section id="app" hidden>
+    <div class="card">
+      <form id="searchForm">
+        <label for="q">دوّر على منتج</label>
+        <div class="row">
+          <input id="q" type="text" placeholder="مثال: لبن، أرز، زيت" autocomplete="off">
+          <button class="primary" type="submit" id="go">ابحث</button>
+        </div>
+      </form>
+      <div class="chips" id="chips"></div>
+      <div id="status"></div>
+      <div id="notes"></div>
+    </div>
+    <div id="results"></div>
+    <div style="text-align:center; margin-top:10px">
+      <button class="ghost" id="changeKey" hidden>تغيير المفتاح</button>
+    </div>
+  </section>
+
+  <footer>
+    البيانات من PriceLens، والسعر هو آخر سعر قُرئ من سبينس في الوقت المكتوب جنبه.
+    سعر الكاشير هو المعتمد.
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------------- إعدادات التشغيل ----------------
+     mode = "direct"   : الصفحة بتنادي PriceLens بمفتاح المستخدم من المتصفح.
+     mode = "proxy"    : الصفحة بتنادي بروكسي صغير (Worker) شايل المفتاح.
+     mode = "snapshot" : الصفحة بتقرا ملف بيانات جاهز من نفس الريبو.
+  -------------------------------------------------- */
+  var CONFIG = {
+    mode: "direct",
+    apiBase: "https://pricelens.store/api/v1/partner",
+    proxyBase: "",
+    snapshotUrl: "data/latest.json"
+  };
+
+  var KEY_STORE = "pricelens_key";
+  var el = function (id) { return document.getElementById(id); };
+  var keyCard = el("keyCard"), app = el("app"), keyInput = el("key"),
+      keyState = el("keyState"), qInput = el("q"), statusEl = el("status"),
+      notesEl = el("notes"), resultsEl = el("results"), goBtn = el("go"),
+      changeKeyBtn = el("changeKey");
+  var snapshot = null;
+
+  function getKey() { try { return localStorage.getItem(KEY_STORE) || ""; } catch (e) { return ""; } }
+  function setKey(v) { try { localStorage.setItem(KEY_STORE, v); } catch (e) {} }
+
+  function money(n) {
+    if (n === null || n === undefined || isNaN(n)) return "—";
+    return Number(n).toLocaleString("ar-EG", { maximumFractionDigits: 2 }) + " ج.م";
+  }
+
+  function when(iso) {
+    if (!iso) return "وقت القراءة مش معروف";
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return String(iso);
+    var mins = Math.round((Date.now() - d.getTime()) / 60000);
+    var rel;
+    if (mins < 1) rel = "دلوقتي";
+    else if (mins < 60) rel = "قبل " + mins + " دقيقة";
+    else if (mins < 1440) rel = "قبل " + Math.round(mins / 60) + " ساعة";
+    else rel = "قبل " + Math.round(mins / 1440) + " يوم";
+    return rel + " (" + d.toLocaleString("ar-EG", { dateStyle: "short", timeStyle: "short" }) + ")";
+  }
+
+  function note(kind, text) {
+    var d = document.createElement("div");
+    d.className = "msg " + kind;
+    d.textContent = text;
+    notesEl.appendChild(d);
+  }
+
+  function apiErrorText(status, body) {
+    var msg = body && body.error && (body.error.message || body.error.code);
+    if (!msg && body && body.message) msg = body.message;
+    if (status === 401) return "المفتاح مرفوض أو منتهي (401)." + (msg ? " " + msg : "");
+    if (status === 403) return "المفتاح مش معاه صلاحية للطلب ده (403)." + (msg ? " " + msg : "");
+    if (status === 429) return "وصلت لحد الطلبات اليومي (429).";
+    return "خطأ من PriceLens (" + status + ")." + (msg ? " " + msg : "");
+  }
+
+  function apiCall(path) {
+    var base = CONFIG.mode === "proxy" ? CONFIG.proxyBase : CONFIG.apiBase;
+    var headers = { "Accept": "application/json" };
+    if (CONFIG.mode === "direct") headers["Authorization"] = "Bearer " + getKey();
+    return fetch(base + path, { headers: headers }).then(function (res) {
+      return res.text().then(function (t) {
+        var body = null;
+        try { body = t ? JSON.parse(t) : null; } catch (e) {}
+        if (!res.ok) { var err = new Error(apiErrorText(res.status, body)); err.status = res.status; throw err; }
+        return body;
+      });
+    });
+  }
+
+  function listOf(obj, names) {
+    if (Array.isArray(obj)) return obj;
+    if (!obj) return [];
+    for (var i = 0; i < names.length; i++) if (Array.isArray(obj[names[i]])) return obj[names[i]];
+    return [];
+  }
+
+  function spinneysOffer(market) {
+    var cands = [];
+    ["offers", "market", "stores", "listings", "prices", "offers_by_store"].forEach(function (k) {
+      if (market && Array.isArray(market[k])) cands = cands.concat(market[k]);
+    });
+    if (Array.isArray(market)) cands = cands.concat(market);
+    for (var i = 0; i < cands.length; i++) {
+      var o = cands[i] || {};
+      if (/spinneys/i.test(String(o.retailer_slug || "")) || /spinneys/i.test(String(o.retailer || ""))) return o;
+    }
+    return null;
+  }
+
+  function badge(inStock) {
+    var s = document.createElement("span");
+    if (inStock === true) { s.className = "badge in"; s.textContent = "متوفر"; }
+    else if (inStock === false) { s.className = "badge out"; s.textContent = "خلص"; }
+    else { s.className = "badge unk"; s.textContent = "المخزون مش معلن"; }
+    return s;
+  }
+
+  function renderOffer(product, offer) {
+    var item = document.createElement("div");
+    item.className = "item";
+
+    var img = document.createElement("img");
+    img.className = "thumb"; img.alt = ""; img.loading = "lazy";
+    if (product.image_url) { img.src = product.image_url; }
+    else { img.style.visibility = "hidden"; }
+    img.onerror = function () { img.style.visibility = "hidden"; };
+    item.appendChild(img);
+
+    var body = document.createElement("div");
+    body.className = "body";
+
+    var name = document.createElement("p");
+    name.className = "name";
+    name.textContent = product.title_ar || product.title || "منتج";
+    body.appendChild(name);
+
+    if (!offer) {
+      var none = document.createElement("div");
+      none.className = "meta";
+      none.textContent = "سبينس مش عارض المنتج ده دلوقتي.";
+      body.appendChild(none);
+      item.appendChild(body);
+      return item;
+    }
+
+    var meta = document.createElement("div");
+    meta.className = "meta";
+    var bits = ["آخر تحديث: " + when(offer.last_seen)];
+    if (offer.stock_qty !== null && offer.stock_qty !== undefined) bits.push("المتبقي: " + offer.stock_qty + " قطعة");
+    if (offer.advertised_price) bits.push("قبل الخصم: " + money(offer.advertised_price));
+    meta.textContent = bits.join(" · ");
+    body.appendChild(meta);
+    item.appendChild(body);
+
+    var side = document.createElement("div");
+    side.className = "side";
+
+    var price = document.createElement("div");
+    price.className = "price";
+    price.appendChild(document.createTextNode(money(offer.price)));
+    price.appendChild(badge(offer.in_stock));
+    side.appendChild(price);
+
+    if (offer.link) {
+      var a = document.createElement("a");
+      a.className = "buy"; a.href = offer.link; a.target = "_blank"; a.rel = "noopener nofollow";
+      a.textContent = "افتح عند سبينس";
+      side.appendChild(a);
+    }
+    item.appendChild(side);
+    return item;
+  }
+
+  function renderList(nodes) {
+    resultsEl.innerHTML = "";
+    if (!nodes.length) { statusEl.textContent = "مفيش نتايج."; return; }
+    var card = document.createElement("div");
+    card.className = "card";
+    nodes.forEach(function (n) { card.appendChild(n); });
+    resultsEl.appendChild(card);
+  }
+
+  /* ---------- بحث حي عبر الـAPI (direct / proxy) ---------- */
+  function searchLive(q) {
+    statusEl.textContent = "بيدوّر على «" + q + "»…";
+    return apiCall("/search?q=" + encodeURIComponent(q)).then(function (data) {
+      var products = listOf(data, ["products", "results", "items", "data"]).slice(0, 10);
+      if (!products.length) { statusEl.textContent = "مفيش منتجات بالاسم ده."; return; }
+      statusEl.textContent = "بيجيب أسعار سبينس لـ" + products.length + " منتج…";
+      return Promise.all(products.map(function (p) {
+        var id = p.id || p.product_id || p.slug;
+        if (!id) return Promise.resolve({ p: p, m: null });
+        return apiCall("/products/" + encodeURIComponent(id) + "/market?days=90")
+          .then(function (m) { return { p: p, m: m }; })
+          .catch(function () { return { p: p, m: null }; });
+      })).then(function (rows) {
+        statusEl.textContent = "نتايج «" + q + "» — أسعار سبينس بس.";
+        renderList(rows.map(function (r) { return renderOffer(r.p, spinneysOffer(r.m)); }));
+      });
+    });
+  }
+
+  /* ---------- بحث من ملف بيانات محفوظ (snapshot) ---------- */
+  function loadSnapshot() {
+    return fetch(CONFIG.snapshotUrl, { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error("ملف البيانات مش موجود (" + r.status + ").");
+      return r.json();
+    }).then(function (d) {
+      snapshot = d || {};
+      var items = Array.isArray(snapshot.items) ? snapshot.items : [];
+      var ageH = snapshot.generated_at ? (Date.now() - new Date(snapshot.generated_at).getTime()) / 3600000 : null;
+      if (ageH !== null && ageH > 24) {
+        note("warn", "البيانات آخر مرة اتحدثت " + when(snapshot.generated_at) + "، يعني أقدم من ٢٤ ساعة. السعر ممكن يكون اتغير.");
+      }
+      if (!items.length) {
+        note("warn", "ملف البيانات فاضي.");
+      } else {
+        statusEl.textContent = items.length + " منتج محفوظ — اكتب اسم منتج للتصفية.";
+      }
+      return items;
+    });
+  }
+
+  function searchSnapshot(q) {
+    var items = Array.isArray(snapshot && snapshot.items) ? snapshot.items : [];
+    var needle = q.trim().toLowerCase();
+    var hits = items.filter(function (it) {
+      var hay = ((it.title_ar || "") + " " + (it.title || "") + " " + (it.brand || "")).toLowerCase();
+      return hay.indexOf(needle) !== -1;
+    }).slice(0, 30);
+    statusEl.textContent = "نتايج «" + q + "» — " + hits.length + " منتج من البيانات المحفوظة.";
+    renderList(hits.map(function (it) {
+      return renderOffer(it, {
+        price: it.price, in_stock: it.in_stock, stock_qty: it.stock_qty,
+        last_seen: it.last_seen, advertised_price: it.advertised_price, link: it.link
+      });
+    }));
+  }
+
+  function search(term) {
+    var q = (term || "").trim();
+    if (!q) return;
+    resultsEl.innerHTML = "";
+    notesEl.innerHTML = "";
+    goBtn.disabled = true;
+    var done = function () { goBtn.disabled = false; };
+
+    if (CONFIG.mode === "snapshot") {
+      var run = function () { try { searchSnapshot(q); } finally { done(); } };
+      if (snapshot) { run(); return; }
+      statusEl.textContent = "بيحمّل البيانات…";
+      loadSnapshot().then(run).catch(function (e) {
+        note("bad", "مش لاقي ملف البيانات: " + e.message);
+        statusEl.textContent = "";
+        done();
+      });
+      return;
+    }
+
+    searchLive(q).catch(function (err) {
+      if (err && err.status) { note("warn", err.message); statusEl.textContent = ""; }
+      else {
+        note("bad", "المتصفح منع الطلب: PriceLens مش بيسمح لصفحة على دومين تاني تنادي الـAPI من المتصفح (CORS). محتاج بروكسي صغير بين الصفحة والـAPI.");
+        statusEl.textContent = "";
+      }
+    }).then(done);
+  }
+
+  el("saveKey").addEventListener("click", function () {
+    var v = keyInput.value.trim();
+    if (!v) { keyState.textContent = "لصق المفتاح الأول."; return; }
+    setKey(v);
+    keyInput.value = "";
+    start();
+  });
+
+  changeKeyBtn.addEventListener("click", function () {
+    try { localStorage.removeItem(KEY_STORE); } catch (e) {}
+    start();
+  });
+
+  el("searchForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    search(qInput.value);
+  });
+
+  ["لبن", "أرز", "زيت", "سكر", "مكرونة", "بيض"].forEach(function (t) {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "chip"; b.textContent = t;
+    b.addEventListener("click", function () { qInput.value = t; search(t); });
+    el("chips").appendChild(b);
+  });
+
+  function start() {
+    notesEl.innerHTML = "";
+    if (CONFIG.mode === "direct" && !getKey()) {
+      keyCard.hidden = false; app.hidden = true;
+      changeKeyBtn.hidden = true;
+      return;
+    }
+    keyCard.hidden = true; app.hidden = false;
+    changeKeyBtn.hidden = CONFIG.mode !== "direct";
+    if (CONFIG.mode === "snapshot") {
+      statusEl.textContent = "بيحمّل البيانات…";
+      loadSnapshot().catch(function (e) {
+        note("bad", "مش لاقي ملف البيانات: " + e.message);
+        statusEl.textContent = "";
+      });
+    }
+  }
+
+  start();
+})();
+</script>
+</body>
+</html>
