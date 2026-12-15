@@ -31,15 +31,34 @@ jobs:
           import json, os, sys, time, random, urllib.request, urllib.parse, datetime
 
           BASE = "https://pricelens.store/api/v1/partner"
+          DATA = "data/latest.json"
           KEY = os.environ.get("PRICELENS_KEY", "").strip()
           if not KEY:
               sys.exit("PRICELENS_KEY secret is missing")
 
-          # Small, sequential batch: the API is slow and rejects bursts.
-          TERMS = ["لبن", "جبنة", "مكرونة", "زيت", "أرز", "milk"]
-          PER_TERM = 3
+          # Brand names are the productive queries: a supermarket carries brands,
+          # so a brand search surfaces products that Spinneys also lists.
+          TERMS = [
+              "Juhayna", "Domty", "Edita", "Chipsy", "Persil", "Ariel", "Fine", "Coca-Cola",
+              "Pepsi", "Lipton", "Nestle", "Cadbury", "Galaxy", "Americana", "Farm Frites",
+              "Dreem", "Savola", "Crystal", "Safi", "Atyab", "El Malika", "Kandil", "Puck",
+              "Kraft", "Nido", "Cerelac", "Pampers", "Johnson", "Sunny", "Vitrac",
+              "Biscomisr", "Molto", "Tiger", "Doritos", "Lays", "Twinkies", "Heinz",
+              "Kelloggs", "Al Doha", "Rasheed",
+              "لبن", "جبنة", "زبادي", "بيض", "أرز", "مكرونة", "دقيق", "سكر", "زيت",
+              "سمنة", "عسل", "شاي", "قهوة", "مياه", "عصير", "صابون", "منظف", "مسحوق",
+              "مناديل", "فراخ", "لحمة", "تونة", "سمك", "بطاطس", "بسكويت", "شوكولاتة",
+              "صلصة", "توابل", "شامبو", "معجون", "حفاضات", "مربي",
+          ]
+          # Rotate: each run takes the next slice of 8 terms, so coverage grows
+          # over the day instead of re-querying the same words.
+          BATCH = 8
+          PER_TERM = 10
+          slot = int(os.environ.get("GITHUB_RUN_NUMBER", "0")) or (datetime.datetime.utcnow().hour // 3 + 1)
+          start = (slot * BATCH) % len(TERMS)
+          batch = [TERMS[(start + i) % len(TERMS)] for i in range(BATCH)]
 
-          def get(path, tries=4):
+          def get(path, tries=3):
               last = None
               for attempt in range(tries):
                   try:
@@ -51,19 +70,25 @@ jobs:
                           return json.loads(r.read().decode("utf-8"))
                   except Exception as e:
                       last = e
-                      wait = 5 * (attempt + 1) + random.uniform(0, 3)
-                      print("retry %d for %s after %s" % (attempt + 1, path, e), flush=True)
-                      time.sleep(wait)
+                      time.sleep(4 * (attempt + 1) + random.uniform(0, 2))
               raise last
 
           items = {}
-          for term in TERMS:
+          if os.path.exists(DATA):
+              try:
+                  with open(DATA, encoding="utf-8") as f:
+                      items = {i["id"]: i for i in json.load(f).get("items", [])}
+              except Exception:
+                  items = {}
+          before = len(items)
+          print("batch:", batch, "| existing items:", before, flush=True)
+
+          for term in batch:
               try:
                   data = get("/search?q=" + urllib.parse.quote(term)).get("data") or {}
               except Exception as e:
                   print("search failed:", term, e, flush=True)
                   continue
-              print("search ok:", term, len(data.get("results") or []), flush=True)
               for p in (data.get("results") or [])[:PER_TERM]:
                   pid = p.get("id")
                   if not pid or pid in items:
@@ -93,25 +118,25 @@ jobs:
                       "last_seen": offer.get("last_seen"),
                       "link": offer.get("link"),
                   }
-                  print("hit:", (p.get("title_ar") or p.get("title"))[:40], offer.get("price"), flush=True)
-                  time.sleep(2)
-              time.sleep(2)
+                  time.sleep(1)
+              time.sleep(1)
 
-          if not items:
-              sys.exit("no Spinneys offers collected - keeping the existing snapshot")
+          print("items now:", len(items), "(added %d)" % (len(items) - before), flush=True)
+          if len(items) <= before:
+              print("nothing new - leaving the snapshot untouched")
+              sys.exit(0)
 
           out = {
               "generated_at": datetime.datetime.now(datetime.timezone.utc)
               .isoformat(timespec="seconds")
               .replace("+00:00", "Z"),
               "store": "Spinneys",
-              "terms": TERMS,
+              "terms": sorted(set(batch)),
               "items": sorted(items.values(), key=lambda i: (i["title_ar"] or i["title"])),
           }
           os.makedirs("data", exist_ok=True)
-          with open("data/latest.json", "w", encoding="utf-8") as f:
+          with open(DATA, "w", encoding="utf-8") as f:
               json.dump(out, f, ensure_ascii=False, indent=1)
-          print("items:", len(out["items"]))
           PY
 
       - name: Commit snapshot
