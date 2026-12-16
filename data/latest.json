@@ -1,28 +1,15 @@
 {
- "generated_at": "2026-12-16T00:51:53Z",
+ "generated_at": "2026-12-16T01:40:35Z",
  "store": "Spinneys",
  "terms": [
-  "Americana",
-  "Ariel",
-  "Cadbury",
-  "Chipsy",
-  "Coca-Cola",
-  "Crystal",
-  "Domty",
-  "Edita",
-  "Fine",
-  "Juhayna",
-  "Nestle",
-  "Pepsi",
-  "Persil",
-  "أرز",
-  "بيض",
-  "جبنة",
-  "دقيق",
-  "زبادي",
-  "زيت",
-  "لبن",
-  "مكرونة"
+  "Al Doha",
+  "Doritos",
+  "Heinz",
+  "Kelloggs",
+  "Lays",
+  "Rasheed",
+  "Tiger",
+  "Twinkies"
  ],
  "items": [
   {
@@ -245,6 +232,19 @@
    "stock_qty": 946,
    "last_seen": "2026-12-15T17:18:51.097Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/f721578a-7064-4537-8826-00d697973ff1?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "9a270cb2-2228-4d1b-885d-d63c83bc6140",
+   "title": "Al Doha Mini Chef Little Farfalle Pasta - Artificial Colors Free - 250 Gr",
+   "title_ar": "الضحى ميني شيف مكرونة فيونكة صغيرة - خالية من الألوان الصناعية - 250 جرام",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/1/411487_1.jpg",
+   "price": 24.45,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 615,
+   "last_seen": "2026-12-16T01:19:59.803Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/75476373-e53f-466e-9440-3a69833397d2?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "31b5a699-15fb-40d5-b481-ea1171afbdca",
