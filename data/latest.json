@@ -1,56 +1,57 @@
 {
- "generated_at": "2026-12-16T10:30:01Z",
+ "generated_at": "2026-12-16T10:37:41Z",
  "store": "Spinneys",
  "terms": [
-  "بطاطس",
-  "تونة",
-  "سمك",
-  "فراخ",
-  "لحمة",
-  "مسحوق",
-  "مناديل",
-  "منظف"
+  "Americana",
+  "Ariel",
+  "Bref",
+  "Cadbury",
+  "Chipsy",
+  "Coca-Cola",
+  "Crystal",
+  "Domty",
+  "Dreem",
+  "Edita",
+  "Farm Frites",
+  "Fine",
+  "Greenland",
+  "Juhayna",
+  "Nestle",
+  "Pepsi",
+  "Persil",
+  "Rainbow",
+  "baby wipes",
+  "bleach",
+  "body lotion",
+  "butter",
+  "chips",
+  "chocolate bar",
+  "corn flakes",
+  "deodorant",
+  "diapers",
+  "facial tissues",
+  "floor cleaner",
+  "frozen chicken",
+  "frozen vegetables",
+  "hand wash",
+  "ice cream",
+  "kitchen towels",
+  "laundry detergent",
+  "olive oil",
+  "shampoo",
+  "spaghetti",
+  "toilet paper",
+  "yogurt",
+  "أرز",
+  "بيض",
+  "جبنة",
+  "دقيق",
+  "زبادي",
+  "زيت",
+  "لبن",
+  "مكرونة"
  ],
  "items": [
-  {
-   "id": "d6c6fba7-f529-46a7-8e97-e177cd5d6c7a",
-   "title": "Al Kamar Tuna Shrdded Chili - 140G",
-   "title_ar": "Al Kamar تونة مفرومة حارة - 140 جرام",
-   "brand": "",
-   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/2/421130_hom0jjjwr6hkeird.jpg",
-   "price": 36.45,
-   "advertised_price": null,
-   "in_stock": true,
-   "stock_qty": 471,
-   "last_seen": "2026-12-16T09:27:11.608Z",
-   "link": "https://pricelens.store/api/v1/affiliate/go/1749fb92-c25c-4c8a-ad76-ac3d7ea33547?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
-  },
-  {
-   "id": "6b98a8e9-0981-4c2a-9404-39830a4f998d",
-   "title": "Alasdekaa - Buffalo Ghee Natural - 425g",
-   "title_ar": "Alasdekaa - سمنة جاموس طبيعية - 425g",
-   "brand": "",
-   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/4/444602_4r3rccpitoaity12.jpg",
-   "price": 357.95,
-   "advertised_price": null,
-   "in_stock": true,
-   "stock_qty": 117,
-   "last_seen": "2026-12-16T05:20:31.997Z",
-   "link": "https://pricelens.store/api/v1/affiliate/go/120a6e04-1dfc-459c-a501-afb09b27113d?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
-  },
-  {
-   "id": "dbfde91c-55f6-4619-8479-6e0c832df2bb",
-   "title": "Class A Stroopwafel Milk & Honey Waffle - 30 Gr",
-   "title_ar": "Class A ستروبوفيل ويفل بالحليب والعسل - 30 غرام",
-   "brand": "",
-   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/2/324787_1.jpg",
-   "price": 9.95,
-   "advertised_price": null,
-   "in_stock": true,
-   "stock_qty": 813,
-   "last_seen": "2026-12-16T06:45:20.647Z",
-   "link": "https://pricelens.store/api/v1/affiliate/go/d9bc9004-61d3-4815-95f4-a566a1b3f470?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
-  },
   {
    "id": "a85499b2-daac-41bb-b17e-24fa1532cb34",
    "title": "Domty - Sandwich Creamy Cheese With Spicy Jalapeno Flavor - 1pc",
@@ -546,19 +547,6 @@
    "link": "https://pricelens.store/api/v1/affiliate/go/0a7f4bd0-af27-4d40-9411-9d1fae21c23d?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
-   "id": "9ee66f08-832f-4e67-a6ec-589c1ece513d",
-   "title": "Dolphin Tuna Shredded - 140 Gr",
-   "title_ar": "تونة دولفين مفتتة - 140 غرام",
-   "brand": "",
-   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/1/412442.jpg",
-   "price": 45.75,
-   "advertised_price": null,
-   "in_stock": true,
-   "stock_qty": 1146,
-   "last_seen": "2026-12-16T09:28:11.974Z",
-   "link": "https://pricelens.store/api/v1/affiliate/go/6665b936-fc0b-4abb-823d-7439ed8323b6?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
-  },
-  {
    "id": "683cd0bd-d735-461d-85c3-b9ca8516b043",
    "title": "Sunshine Express Tuna - Shredded- 95 Gm",
    "title_ar": "تونة سانشاين اكسبرس - مفتتة - 95 جم",
@@ -988,32 +976,6 @@
    "link": "https://pricelens.store/api/v1/affiliate/go/1f891afc-6519-4cc5-86c8-8567cb65c692?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
-   "id": "7654a215-b71b-41e3-b40d-ab4b9d7faffa",
-   "title": "Mario Spicy Tuna Flakes - 150G",
-   "title_ar": "رقائق تونة حارة Mario - 150غ",
-   "brand": "",
-   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/2/1/219675_5hkqem1ou2zoig5s.jpg",
-   "price": 37.95,
-   "advertised_price": null,
-   "in_stock": true,
-   "stock_qty": 1315,
-   "last_seen": "2026-12-16T09:27:20.159Z",
-   "link": "https://pricelens.store/api/v1/affiliate/go/8be491b9-c606-414f-931c-561aae89bef8?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
-  },
-  {
-   "id": "9ab6aa7a-f4de-461f-83cb-3f19bd356b3f",
-   "title": "Rawaby keshta ghee 1.5 kg",
-   "title_ar": "روابي سمنة قشطة 1.5 kg",
-   "brand": "",
-   "image_url": "https://m.media-amazon.com/images/I/81e4ZZhZNOL._AC_UL320_.jpg",
-   "price": 202.95,
-   "advertised_price": null,
-   "in_stock": true,
-   "stock_qty": 690,
-   "last_seen": "2026-12-16T05:12:55.060Z",
-   "link": "https://pricelens.store/api/v1/affiliate/go/2ed72672-2094-4ee6-a135-6d1f1dd92484?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
-  },
-  {
    "id": "b8b8ff51-ecff-4174-bc8a-ddbb1798ce74",
    "title": "Sunny Mixed Butter - 1 kg",
    "title_ar": "زبدة خليط صني - 1 كجم",
@@ -1157,19 +1119,6 @@
    "link": "https://pricelens.store/api/v1/affiliate/go/dcf714c3-9129-4a0c-bb4c-655282824aa7?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
-   "id": "d39b196f-58da-4260-981c-e839d4f762f3",
-   "title": "Stream Tuna Shredded Spicy - 140G",
-   "title_ar": "ستريم تونة مفتتة حارة - 140G",
-   "brand": "",
-   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/3/439972_sg1e9uao7ptg5ttw.jpg",
-   "price": 38.45,
-   "advertised_price": null,
-   "in_stock": true,
-   "stock_qty": 237,
-   "last_seen": "2026-12-16T09:27:21.901Z",
-   "link": "https://pricelens.store/api/v1/affiliate/go/7560ec3f-5dcd-43a5-b032-6df046ad8037?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
-  },
-  {
    "id": "377747e0-df67-4085-902e-a4f2c25c3053",
    "title": "Atyab Oriental Sausages - 350G",
    "title_ar": "سجق شرقي أطياب - 350 جرام",
@@ -1181,19 +1130,6 @@
    "stock_qty": 260,
    "last_seen": "2026-12-15T17:57:56.565Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/aca93a48-fefd-4037-911f-9e36faad62d2?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
-  },
-  {
-   "id": "66e75155-bd01-4887-aed1-97fdf9808d2f",
-   "title": "Extra El Halloub Natural Ghee-700G",
-   "title_ar": "سمنة إكستر الحلوب طبيعية - 700G",
-   "brand": "",
-   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/e/9/e90160be-51f2-4a43-ae6b-96e2a14d4e1f.png",
-   "price": 424.6,
-   "advertised_price": null,
-   "in_stock": true,
-   "stock_qty": 29,
-   "last_seen": "2026-12-16T05:21:11.095Z",
-   "link": "https://pricelens.store/api/v1/affiliate/go/2324d7ce-252d-4b11-99f6-c26c060adfe5?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "0cc4027a-2fb8-43bf-9990-25acd2b44ca7",
@@ -1612,19 +1548,6 @@
    "link": "https://pricelens.store/api/v1/affiliate/go/eac8492a-5bf1-4288-8d19-4286de29d20b?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
-   "id": "0a3b75d2-7470-4c0e-bb6c-9cc25bc360a4",
-   "title": "FITNESS - BISCUIT W/OATS  HONEY  - 4PC",
-   "title_ar": "فيتنس - بسكويت بالشوفان والعسل - 4 قطع",
-   "brand": "",
-   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/6/469410_3cggmuollb7u71gw.png",
-   "price": 9.95,
-   "advertised_price": null,
-   "in_stock": true,
-   "stock_qty": 6206,
-   "last_seen": "2026-12-16T06:45:23.095Z",
-   "link": "https://pricelens.store/api/v1/affiliate/go/c44d3245-f675-411a-9b04-0c6a21db6796?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
-  },
-  {
    "id": "4cc65d9d-e9de-4fde-860d-9da1ad0d38fd",
    "title": "Cadbury - Wafer Roll Filled+Coated W/Cocoa Cream - 22g",
    "title_ar": "كادبوري - رول وافر محشو ومغطى بكريمة الكاكاو - 22g",
@@ -1714,19 +1637,6 @@
    "stock_qty": 1892,
    "last_seen": "2026-12-15T16:22:43.300Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/c63798ab-25fc-4349-82a3-e670da0518a1?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
-  },
-  {
-   "id": "fdae93da-aebe-4b74-8d67-b81966c6eb35",
-   "title": "Crystal Ghee Vegetable Yellow - 2.5 Kg",
-   "title_ar": "كريستال سمنة نباتي صفراء - 2.5 كجم",
-   "brand": "",
-   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/2/7/276999_2.jpg",
-   "price": 317.95,
-   "advertised_price": null,
-   "in_stock": true,
-   "stock_qty": 285,
-   "last_seen": "2026-12-16T05:19:59.765Z",
-   "link": "https://pricelens.store/api/v1/affiliate/go/7e97660f-9ba5-4d8b-914e-43f70067cd01?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "e282ade0-21e0-4bf3-959d-b94f9a351613",
@@ -2249,6 +2159,19 @@
    "link": "https://pricelens.store/api/v1/affiliate/go/83740f9b-978d-4e31-80bb-e48f0bd67573?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
+   "id": "c49d6f06-53b5-4ee4-9fb8-70a791db5675",
+   "title": "Handy Facial Tissues - 120 Sheets",
+   "title_ar": "مناديل وجه هاندي - 120 منديل",
+   "brand": "",
+   "image_url": "https://mcprod.seoudisupermarket.com/media/catalog/product/cache/da04281da854ec319aff2207cb4cdbf5/6/2/6223001900023.jpg",
+   "price": 30.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 133,
+   "last_seen": "2026-12-16T09:26:34.207Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/a70802db-279f-4d66-a7fc-8940dd5d3fa3?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
    "id": "aab914fe-f4bd-4699-9fa9-f7507aad61b6",
    "title": "Romance Kitchen Towels - 6Pc",
    "title_ar": "مناشف مطبخ Romance - 6 قطع",
@@ -2496,4 +2419,4 @@
    "link": "https://pricelens.store/api/v1/affiliate/go/f3b61c1c-bb2c-429c-9854-73039e5ffa10?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   }
  ]
-}
+  }
