@@ -15,7 +15,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -23,126 +23,24 @@ jobs:
         with:
           python-version: "3.12"
 
+      # The harvest itself lives in scripts/refresh_spinneys.py so it can be
+      # reviewed and syntax-checked on its own. It merges by product id, prints
+      # a run report, and exits non-zero when every search failed.
       - name: Pull Spinneys offers from PriceLens
         env:
           PRICELENS_KEY: ${{ secrets.PRICELENS_KEY }}
-        run: |
-          python - <<'PY'
-          import json, os, sys, time, random, urllib.request, urllib.parse, datetime
-
-          BASE = "https://pricelens.store/api/v1/partner"
-          DATA = "data/latest.json"
-          KEY = os.environ.get("PRICELENS_KEY", "").strip()
-          if not KEY:
-              sys.exit("PRICELENS_KEY secret is missing")
-
-          # Brand names are the productive queries: a supermarket carries brands,
-          # so a brand search surfaces products that Spinneys also lists.
-          TERMS = [
-              "Juhayna", "Domty", "Edita", "Chipsy", "Persil", "Ariel", "Fine", "Coca-Cola",
-              "Pepsi", "Lipton", "Nestle", "Cadbury", "Galaxy", "Americana", "Farm Frites",
-              "Dreem", "Savola", "Crystal", "Safi", "Atyab", "El Malika", "Kandil", "Puck",
-              "Kraft", "Nido", "Cerelac", "Pampers", "Johnson", "Sunny", "Vitrac",
-              "Biscomisr", "Molto", "Tiger", "Doritos", "Lays", "Twinkies", "Heinz",
-              "Kelloggs", "Al Doha", "Rasheed",
-              "لبن", "جبنة", "زبادي", "بيض", "أرز", "مكرونة", "دقيق", "سكر", "زيت",
-              "سمنة", "عسل", "شاي", "قهوة", "مياه", "عصير", "صابون", "منظف", "مسحوق",
-              "مناديل", "فراخ", "لحمة", "تونة", "سمك", "بطاطس", "بسكويت", "شوكولاتة",
-              "صلصة", "توابل", "شامبو", "معجون", "حفاضات", "مربي",
-          ]
-          # Rotate: each run takes the next slice of 8 terms, so coverage grows
-          # over the day instead of re-querying the same words.
-          BATCH = 8
-          PER_TERM = 10
-          slot = int(os.environ.get("GITHUB_RUN_NUMBER", "0")) or (datetime.datetime.utcnow().hour // 3 + 1)
-          start = (slot * BATCH) % len(TERMS)
-          batch = [TERMS[(start + i) % len(TERMS)] for i in range(BATCH)]
-
-          def get(path, tries=3):
-              last = None
-              for attempt in range(tries):
-                  try:
-                      req = urllib.request.Request(
-                          BASE + path,
-                          headers={"Authorization": "Bearer " + KEY, "Accept": "application/json"},
-                      )
-                      with urllib.request.urlopen(req, timeout=90) as r:
-                          return json.loads(r.read().decode("utf-8"))
-                  except Exception as e:
-                      last = e
-                      time.sleep(4 * (attempt + 1) + random.uniform(0, 2))
-              raise last
-
-          items = {}
-          if os.path.exists(DATA):
-              try:
-                  with open(DATA, encoding="utf-8") as f:
-                      items = {i["id"]: i for i in json.load(f).get("items", [])}
-              except Exception:
-                  items = {}
-          before = len(items)
-          print("batch:", batch, "| existing items:", before, flush=True)
-
-          for term in batch:
-              try:
-                  data = get("/search?q=" + urllib.parse.quote(term)).get("data") or {}
-              except Exception as e:
-                  print("search failed:", term, e, flush=True)
-                  continue
-              for p in (data.get("results") or [])[:PER_TERM]:
-                  pid = p.get("id")
-                  if not pid or pid in items:
-                      continue
-                  try:
-                      market = get("/products/%s/market?days=90" % pid)
-                  except Exception as e:
-                      print("market failed:", pid, e, flush=True)
-                      continue
-                  offer = None
-                  for c in (market.get("data") or {}).get("competitors") or []:
-                      if str(c.get("retailer_slug", "")).lower() == "spinneys":
-                          offer = c
-                          break
-                  if not offer:
-                      continue
-                  items[pid] = {
-                      "id": pid,
-                      "title": p.get("title") or "",
-                      "title_ar": p.get("title_ar") or "",
-                      "brand": p.get("brand") or "",
-                      "image_url": p.get("image_url") or "",
-                      "price": offer.get("price"),
-                      "advertised_price": offer.get("advertised_price"),
-                      "in_stock": offer.get("in_stock"),
-                      "stock_qty": offer.get("stock_qty"),
-                      "last_seen": offer.get("last_seen"),
-                      "link": offer.get("link"),
-                  }
-                  time.sleep(1)
-              time.sleep(1)
-
-          print("items now:", len(items), "(added %d)" % (len(items) - before), flush=True)
-          if len(items) <= before:
-              print("nothing new - leaving the snapshot untouched")
-              sys.exit(0)
-
-          out = {
-              "generated_at": datetime.datetime.now(datetime.timezone.utc)
-              .isoformat(timespec="seconds")
-              .replace("+00:00", "Z"),
-              "store": "Spinneys",
-              "terms": sorted(set(batch)),
-              "items": sorted(items.values(), key=lambda i: (i["title_ar"] or i["title"])),
-          }
-          os.makedirs("data", exist_ok=True)
-          with open(DATA, "w", encoding="utf-8") as f:
-              json.dump(out, f, ensure_ascii=False, indent=1)
-          PY
+          RUN_BUDGET_SECONDS: "780"
+          REQUEST_TIMEOUT_SECONDS: "45"
+        run: python scripts/refresh_spinneys.py
 
       - name: Commit snapshot
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/latest.json
-          git diff --staged --quiet || git commit -m "refresh spinneys snapshot"
-          git push
+          if git diff --staged --quiet; then
+            echo "snapshot unchanged - nothing to commit"
+          else
+            git commit -m "refresh spinneys snapshot"
+            git push
+          fi
