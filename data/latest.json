@@ -1,11 +1,27 @@
 {
- "generated_at": "2026-12-15T19:20:58Z",
+ "generated_at": "2026-12-16T00:51:53Z",
  "store": "Spinneys",
  "terms": [
+  "Americana",
+  "Ariel",
+  "Cadbury",
+  "Chipsy",
+  "Coca-Cola",
+  "Crystal",
+  "Domty",
+  "Edita",
+  "Fine",
+  "Juhayna",
+  "Nestle",
+  "Pepsi",
+  "Persil",
   "أرز",
   "بيض",
+  "جبنة",
   "دقيق",
+  "زبادي",
   "زيت",
+  "لبن",
   "مكرونة"
  ],
  "items": [
@@ -18,8 +34,8 @@
    "price": 13.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 103,
-   "last_seen": "2026-12-15T16:22:27.054Z",
+   "stock_qty": 110,
+   "last_seen": "2026-12-15T22:16:20.966Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/e63de2bf-c486-4c66-8bc5-c1ae9363224f?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -31,8 +47,8 @@
    "price": 13.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 271,
-   "last_seen": "2026-12-15T16:22:27.054Z",
+   "stock_qty": 319,
+   "last_seen": "2026-12-15T22:16:20.999Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/31ffec76-4c82-4a10-8c60-ca5a2006f0d4?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -161,8 +177,8 @@
    "price": 89.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 227,
-   "last_seen": "2026-12-15T17:27:02.026Z",
+   "stock_qty": 216,
+   "last_seen": "2026-12-15T23:09:53.318Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/d08176ee-a3dc-46c6-88ab-8c4c7a2e4b85?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -187,8 +203,8 @@
    "price": 4.5,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 1871,
-   "last_seen": "2026-12-15T16:20:18.482Z",
+   "stock_qty": 1866,
+   "last_seen": "2026-12-15T22:15:15.520Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/2ada3c4e-7cce-4246-9153-2b88b394fc41?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -213,8 +229,8 @@
    "price": 229.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 605,
-   "last_seen": "2026-12-15T18:00:55.516Z",
+   "stock_qty": 600,
+   "last_seen": "2026-12-16T00:33:28.332Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/894fee57-5c1e-4ada-a259-fd48a425ff0f?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -252,8 +268,8 @@
    "price": 30,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 1040,
-   "last_seen": "2026-12-15T17:19:36.726Z",
+   "stock_qty": 1117,
+   "last_seen": "2026-12-15T22:18:13.372Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/e5ede8e3-a7cb-4453-8499-e553a6100f64?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -343,8 +359,8 @@
    "price": 7.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 238,
-   "last_seen": "2026-12-15T16:20:31.149Z",
+   "stock_qty": 237,
+   "last_seen": "2026-12-15T22:15:39.572Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/539f47f1-077f-4748-9721-951f320b8016?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -356,8 +372,8 @@
    "price": 10.5,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 4440,
-   "last_seen": "2026-12-15T16:20:52.862Z",
+   "stock_qty": 4740,
+   "last_seen": "2026-12-15T22:16:00.840Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/f1611852-cf8d-44a3-9d16-d685b4ecca72?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -369,9 +385,22 @@
    "price": 11.5,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 4004,
-   "last_seen": "2026-12-15T16:20:57.203Z",
+   "stock_qty": 3935,
+   "last_seen": "2026-12-15T22:16:05.182Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/cc8727d5-e967-448b-bbb7-4c4faf536318?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "8b889ab1-282b-4b62-8a98-5f4f6b4af36a",
+   "title": "BIG - POTATO CHIPS WITH SEASONED CHEESE  - 63-73G",
+   "title_ar": "بيج - شيبس بطاطس بالجبنة المتبلة - 63-73G",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/4/447894_x87wejcudmjdv8bf.jpg",
+   "price": 10,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 1400,
+   "last_seen": "2026-12-15T22:15:54.296Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/45de08a6-0641-4514-9db8-78a168a9a2e6?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "31121f1f-07d4-4ed7-b35c-3a9877a6eaa9",
@@ -421,8 +450,8 @@
    "price": 209.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 764,
-   "last_seen": "2026-12-15T18:00:23.338Z",
+   "stock_qty": 751,
+   "last_seen": "2026-12-16T00:32:15.646Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/e8cd72f5-7f94-4a3e-81e2-8b60addefb79?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -434,8 +463,8 @@
    "price": 109.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 699,
-   "last_seen": "2026-12-15T17:28:16.832Z",
+   "stock_qty": 695,
+   "last_seen": "2026-12-15T23:12:51.591Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/b809e1e9-e4be-4b02-9908-06f0e87a9fcf?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -447,8 +476,8 @@
    "price": 9.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 1452,
-   "last_seen": "2026-12-15T16:20:38.523Z",
+   "stock_qty": 1446,
+   "last_seen": "2026-12-15T22:15:46.063Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/d33c9ac1-c604-40d1-bfde-ea83cef270e8?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -551,8 +580,8 @@
    "price": 9.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 1759,
-   "last_seen": "2026-12-15T16:20:41.214Z",
+   "stock_qty": 1829,
+   "last_seen": "2026-12-15T22:15:47.939Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/82a5e68f-a35c-408b-a6fc-f93d8a4d0c9a?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -590,8 +619,8 @@
    "price": 13.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 136,
-   "last_seen": "2026-12-15T16:22:27.054Z",
+   "stock_qty": 150,
+   "last_seen": "2026-12-15T22:16:20.999Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/7dbd8404-50c4-4537-b9ee-c22f2575e4b9?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -603,8 +632,8 @@
    "price": 13.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 242,
-   "last_seen": "2026-12-15T16:22:27.054Z",
+   "stock_qty": 253,
+   "last_seen": "2026-12-15T22:16:20.999Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/a629837a-4f41-4bde-a2a9-277d97eede4b?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -616,8 +645,8 @@
    "price": 13.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 190,
-   "last_seen": "2026-12-15T16:22:27.054Z",
+   "stock_qty": 233,
+   "last_seen": "2026-12-15T22:16:20.966Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/a32f13f3-8c5b-410b-97c0-111e872419e6?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -629,8 +658,8 @@
    "price": 13.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 190,
-   "last_seen": "2026-12-15T16:22:27.054Z",
+   "stock_qty": 211,
+   "last_seen": "2026-12-15T22:16:20.966Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/d57f0c59-636f-44e1-b324-14840a743d6b?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -642,8 +671,8 @@
    "price": 13.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 287,
-   "last_seen": "2026-12-15T16:22:27.054Z",
+   "stock_qty": 328,
+   "last_seen": "2026-12-15T22:16:20.966Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/a6ca3878-1c63-40fc-999a-c04f2c251dbc?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -655,8 +684,8 @@
    "price": 13.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 153,
-   "last_seen": "2026-12-15T16:22:27.054Z",
+   "stock_qty": 200,
+   "last_seen": "2026-12-15T22:16:20.999Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/ea92ed3f-3491-43cf-9c93-e40629b94018?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -668,8 +697,8 @@
    "price": 13.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 159,
-   "last_seen": "2026-12-15T16:22:27.054Z",
+   "stock_qty": 190,
+   "last_seen": "2026-12-15T22:16:20.999Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/552f4691-a3f2-4f70-9049-95619ca94b0b?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -681,8 +710,8 @@
    "price": 13.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 188,
-   "last_seen": "2026-12-15T16:22:27.054Z",
+   "stock_qty": 218,
+   "last_seen": "2026-12-15T22:16:20.999Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/1f891afc-6519-4cc5-86c8-8567cb65c692?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -708,7 +737,7 @@
    "advertised_price": null,
    "in_stock": true,
    "stock_qty": 1342,
-   "last_seen": "2026-12-15T17:28:29.078Z",
+   "last_seen": "2026-12-15T23:13:18.812Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/fc72fb27-4af7-47b9-b853-ec82fe2d3468?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -746,8 +775,8 @@
    "price": 91.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 2850,
-   "last_seen": "2026-12-15T17:27:14.268Z",
+   "stock_qty": 3509,
+   "last_seen": "2026-12-15T23:10:18.434Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/cfe46e9f-859f-4ef2-93ad-d799c31a2a37?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -759,8 +788,8 @@
    "price": 123.5,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 4107,
-   "last_seen": "2026-12-15T17:56:38.871Z",
+   "stock_qty": 4081,
+   "last_seen": "2026-12-15T23:14:31.936Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/6ed42917-2027-426e-ac45-981d3cf4071f?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -772,8 +801,8 @@
    "price": 196.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 2218,
-   "last_seen": "2026-12-15T17:59:59.704Z",
+   "stock_qty": 2288,
+   "last_seen": "2026-12-16T00:31:16.801Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/65b48e88-babe-40cc-a43c-0dea38594b10?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -785,8 +814,8 @@
    "price": 99.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 814,
-   "last_seen": "2026-12-15T17:27:40.568Z",
+   "stock_qty": 798,
+   "last_seen": "2026-12-15T23:11:16.066Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/344d4b88-58d2-4639-ba12-c2a5aaf8b0c8?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -954,8 +983,8 @@
    "price": 9.5,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 4542,
-   "last_seen": "2026-12-15T16:20:36.734Z",
+   "stock_qty": 4529,
+   "last_seen": "2026-12-15T22:15:43.967Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/8e8a3830-15d5-428b-a64a-4d0d06f235c9?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -967,8 +996,8 @@
    "price": 15,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 2052,
-   "last_seen": "2026-12-15T16:22:43.300Z",
+   "stock_qty": 2064,
+   "last_seen": "2026-12-15T22:16:38.296Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/b4ca27fc-2e26-4d1a-8737-93f6f8e9a1d5?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1059,7 +1088,7 @@
    "advertised_price": null,
    "in_stock": true,
    "stock_qty": 1021,
-   "last_seen": "2026-12-15T16:20:32.603Z",
+   "last_seen": "2026-12-15T22:15:40.681Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/0157c75b-c63f-4276-8431-a5fda7d4baf3?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1071,8 +1100,8 @@
    "price": 113.81,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 691,
-   "last_seen": "2026-12-15T17:28:31.412Z",
+   "stock_qty": 674,
+   "last_seen": "2026-12-15T23:13:24.734Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/5d001d2e-8941-4f3b-bd42-fef8b378a500?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1097,8 +1126,8 @@
    "price": 24.45,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 480,
-   "last_seen": "2026-12-15T17:19:00.620Z",
+   "stock_qty": 477,
+   "last_seen": "2026-12-15T22:17:39.124Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/31474725-789c-4f0b-b88b-ff3060416061?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1110,8 +1139,8 @@
    "price": 30.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 288,
-   "last_seen": "2026-12-15T17:19:39.041Z",
+   "stock_qty": 286,
+   "last_seen": "2026-12-15T22:18:16.904Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/0cd4dcdd-6474-4229-86c2-828f778185b2?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1123,8 +1152,8 @@
    "price": 30.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 382,
-   "last_seen": "2026-12-15T17:19:43.060Z",
+   "stock_qty": 379,
+   "last_seen": "2026-12-15T22:18:16.904Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/78f69ea8-8d86-4401-9738-63bd5bcfa54a?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1136,8 +1165,8 @@
    "price": 30.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 290,
-   "last_seen": "2026-12-15T17:19:39.041Z",
+   "stock_qty": 289,
+   "last_seen": "2026-12-15T22:18:16.904Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/dd7b588e-23d1-478c-b191-1ca4387012e6?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1149,8 +1178,8 @@
    "price": 30.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 285,
-   "last_seen": "2026-12-15T17:19:39.117Z",
+   "stock_qty": 283,
+   "last_seen": "2026-12-15T22:18:16.876Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/a639ad54-9049-470a-ab9b-29110092c470?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1165,6 +1194,71 @@
    "stock_qty": 241,
    "last_seen": "2026-12-15T17:20:47.328Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/eac8492a-5bf1-4288-8d19-4286de29d20b?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "4cc65d9d-e9de-4fde-860d-9da1ad0d38fd",
+   "title": "Cadbury - Wafer Roll Filled+Coated W/Cocoa Cream - 22g",
+   "title_ar": "كادبوري - رول وافر محشو ومغطى بكريمة الكاكاو - 22g",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/6/464237_lrnsnvvkjzr2ylrj.png",
+   "price": 9.5,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 9552,
+   "last_seen": "2026-12-15T22:15:43.932Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/5f716c5d-4909-4181-bb84-34371a7d965c?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "b15b2d62-6340-459a-b652-3a13b90696cd",
+   "title": "CADBURY - BUBBLY MILK CHOCOLATE  - 13.50G",
+   "title_ar": "كادبوري - شوكولاتة بالحليب بوبلي - 13.50 جرام",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/6/461164_9td3ohetukmirqs4.jpg",
+   "price": 13.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 341,
+   "last_seen": "2026-12-15T22:16:24.588Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/cfc35dd0-4b78-4c3d-892a-f46b94ecc330?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "1d779b17-80c3-4dc7-8c0a-bf4087932fb6",
+   "title": "Cadbury - Delight Biscuit Coated+Filled W/Chocolate - 25.5g",
+   "title_ar": "كادبوري دلايت بسكويت مغطى ومحشو بالشوكولاتة - 25.5 جم",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/d/o/download_6.jpg",
+   "price": 14.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 7485,
+   "last_seen": "2026-12-15T22:16:32.518Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/9a06821c-9e4a-46a1-98c7-5383a2667c91?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "250ed1ad-095d-4afa-a6a0-55e8a74b2d86",
+   "title": "CADBURY - MILK CHOCOLATE W/ OREO - 16G",
+   "title_ar": "كادبوري شوكولاتة بالحليب مع أورييو - 16 جم",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/6/461163_mziwi67msetxzp1s.jpg",
+   "price": 14.5,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 445,
+   "last_seen": "2026-12-15T22:16:28.519Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/35c70d19-314f-4c31-8d7d-319b3767070e?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "1a499399-a5e0-4c62-858d-781f2454f8fc",
+   "title": "CADBURY - MARVELLOUS CREATION MILK CHOCOLATE  - 19G",
+   "title_ar": "كادبوري مارفيلوس كرييشن شوكولاتة بالحليب - 19 جم",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/6/465468_a7y5ljsu7n4pirpf.jpg",
+   "price": 14.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 293,
+   "last_seen": "2026-12-15T22:16:34.611Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/841712a4-f2ba-45cd-b5fa-4d2660b10aba?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "4afef37e-75d1-41fb-8e08-55e0e6760096",
@@ -1201,8 +1295,8 @@
    "price": 12.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 7780,
-   "last_seen": "2026-12-15T16:22:21.727Z",
+   "stock_qty": 7667,
+   "last_seen": "2026-12-15T22:16:10.724Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/ce8917c1-794e-4ec3-82c2-ffb015f2cfbc?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1214,8 +1308,8 @@
    "price": 19.75,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 3795,
-   "last_seen": "2026-12-15T16:23:09.799Z",
+   "stock_qty": 3757,
+   "last_seen": "2026-12-15T22:17:10.436Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/332d031d-5f1e-4aba-811a-6b25aa322ce4?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1227,9 +1321,22 @@
    "price": 12.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 5397,
-   "last_seen": "2026-12-15T16:22:21.727Z",
+   "stock_qty": 5344,
+   "last_seen": "2026-12-15T22:16:10.724Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/0109df88-a2bf-4fb0-901e-fe013a85be22?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "5c9a94f7-9261-4cf3-b601-92428ca53572",
+   "title": "Cadbury 3In1 Hot Cocoa Sachet - 30 Gr",
+   "title_ar": "كيس هوت كوكوا 3 في 1 من كادبوري - 30 جم",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/4/340398_1.jpg",
+   "price": 12.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 12933,
+   "last_seen": "2026-12-15T22:16:10.724Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/13647a20-6bc5-4c52-9602-fcd7e473177a?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "84a9c63c-f6ae-4524-85a2-90c597b6c100",
@@ -1318,8 +1425,8 @@
    "price": 81.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 516,
-   "last_seen": "2026-12-15T17:26:29.880Z",
+   "stock_qty": 583,
+   "last_seen": "2026-12-15T23:08:39.962Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/dcb277db-f2e1-4692-b827-8743b29db771?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1331,8 +1438,8 @@
    "price": 89.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 242,
-   "last_seen": "2026-12-15T17:27:02.026Z",
+   "stock_qty": 239,
+   "last_seen": "2026-12-15T23:09:53.281Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/fa16913d-c915-485d-b1a1-0105f364e112?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1344,8 +1451,8 @@
    "price": 9.75,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 638,
-   "last_seen": "2026-12-15T16:20:38.506Z",
+   "stock_qty": 636,
+   "last_seen": "2026-12-15T22:15:46.063Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/8836b129-63c3-42a7-89a5-8468a10d07a4?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1410,7 +1517,7 @@
    "advertised_price": null,
    "in_stock": true,
    "stock_qty": 33,
-   "last_seen": "2026-12-15T16:20:38.506Z",
+   "last_seen": "2026-12-15T22:15:46.063Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/7ecd4500-899a-4093-8dc0-a07221438cbe?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1423,7 +1530,7 @@
    "advertised_price": null,
    "in_stock": true,
    "stock_qty": 71,
-   "last_seen": "2026-12-15T16:20:38.506Z",
+   "last_seen": "2026-12-15T22:15:47.939Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/0cac1b93-8a68-44a3-b5d6-0be1573da99b?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1448,8 +1555,8 @@
    "price": 9.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 155,
-   "last_seen": "2026-12-15T16:20:38.506Z",
+   "stock_qty": 151,
+   "last_seen": "2026-12-15T22:15:46.063Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/70c0cdbf-0a76-40fb-8491-d546410e3442?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1461,8 +1568,8 @@
    "price": 9.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 44,
-   "last_seen": "2026-12-15T16:20:40.999Z",
+   "stock_qty": 24,
+   "last_seen": "2026-12-15T22:15:47.939Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/f3456e5f-9d59-4fb5-9654-60e1ad937891?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1514,7 +1621,7 @@
    "advertised_price": null,
    "in_stock": true,
    "stock_qty": 930,
-   "last_seen": "2026-12-15T16:20:34.514Z",
+   "last_seen": "2026-12-15T22:15:41.820Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/9063cb70-34da-455f-b98c-aca90a9ee92e?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1539,8 +1646,8 @@
    "price": 9.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 21912,
-   "last_seen": "2026-12-15T16:20:38.523Z",
+   "stock_qty": 21669,
+   "last_seen": "2026-12-15T22:15:46.164Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/80a5ecd3-4a3f-491a-ac5c-1ff780704ff3?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1656,8 +1763,8 @@
    "price": 5,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 954,
-   "last_seen": "2026-12-15T16:20:20.572Z",
+   "stock_qty": 952,
+   "last_seen": "2026-12-15T22:15:17.818Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/11af5e31-d2c5-498b-8008-ce7cf6fb4da4?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
