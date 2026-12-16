@@ -112,14 +112,26 @@ def get(path, tries=2, timeout=REQUEST_TIMEOUT):
 
 
 def load_items():
+    """Read the current snapshot.
+
+    Never fall back to an empty snapshot when the file exists: a run that
+    started from nothing would write a snapshot holding only its own batch and
+    quietly drop every product collected so far.
+    """
     if not os.path.exists(DATA):
         return {}
     try:
         with open(DATA, encoding="utf-8") as handle:
-            return {item["id"]: item for item in json.load(handle).get("items", [])}
+            snapshot = json.load(handle)
+        items = {item["id"]: item for item in snapshot.get("items") or []}
     except Exception as error:
-        say("warning: could not read %s (%s); starting from an empty snapshot" % (DATA, error))
-        return {}
+        sys.exit(
+            "refusing to run: %s exists but cannot be read as a snapshot (%s); "
+            "fix the file instead of overwriting it" % (DATA, error)
+        )
+    if not items:
+        sys.exit("refusing to run: %s exists but lists no items; fix the file instead of overwriting it" % DATA)
+    return items
 
 
 def pick_batch():
