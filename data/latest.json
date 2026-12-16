@@ -1,15 +1,32 @@
 {
- "generated_at": "2026-12-16T01:40:35Z",
+ "generated_at": "2026-12-16T06:34:47Z",
  "store": "Spinneys",
  "terms": [
-  "Al Doha",
-  "Doritos",
-  "Heinz",
-  "Kelloggs",
-  "Lays",
-  "Rasheed",
-  "Tiger",
-  "Twinkies"
+  "Americana",
+  "Ariel",
+  "Cadbury",
+  "Chipsy",
+  "Coca-Cola",
+  "Crystal",
+  "Domty",
+  "Dreem",
+  "Edita",
+  "Farm Frites",
+  "Fine",
+  "Greenland",
+  "Juhayna",
+  "Nestle",
+  "Pepsi",
+  "Persil",
+  "Rainbow",
+  "أرز",
+  "بيض",
+  "جبنة",
+  "دقيق",
+  "زبادي",
+  "زيت",
+  "لبن",
+  "مكرونة"
  ],
  "items": [
   {
@@ -37,6 +54,19 @@
    "stock_qty": 319,
    "last_seen": "2026-12-15T22:16:20.999Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/31ffec76-4c82-4a10-8c60-ca5a2006f0d4?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "fe1e36f2-3f00-438f-adeb-56d76b28cfc1",
+   "title": "Greenland - Cream Cheese Tomn - 125g",
+   "title_ar": "Greenland - جبن كريمي طوم 125 غرام",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/2/7/276591.jpg",
+   "price": 13.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 9999,
+   "last_seen": "2026-12-16T06:28:02.291Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/8266d8f7-cee8-4fbb-b61f-27936a630c09?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "72e9d68a-2912-4851-a536-2e14fba4be38",
@@ -234,19 +264,6 @@
    "link": "https://pricelens.store/api/v1/affiliate/go/f721578a-7064-4537-8826-00d697973ff1?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
-   "id": "9a270cb2-2228-4d1b-885d-d63c83bc6140",
-   "title": "Al Doha Mini Chef Little Farfalle Pasta - Artificial Colors Free - 250 Gr",
-   "title_ar": "الضحى ميني شيف مكرونة فيونكة صغيرة - خالية من الألوان الصناعية - 250 جرام",
-   "brand": "",
-   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/1/411487_1.jpg",
-   "price": 24.45,
-   "advertised_price": null,
-   "in_stock": true,
-   "stock_qty": 615,
-   "last_seen": "2026-12-16T01:19:59.803Z",
-   "link": "https://pricelens.store/api/v1/affiliate/go/75476373-e53f-466e-9440-3a69833397d2?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
-  },
-  {
    "id": "31b5a699-15fb-40d5-b481-ea1171afbdca",
    "title": "Aifa Tuna Shredded  Soya Oil - 140G",
    "title_ar": "ايفا تونة مفتتة بزيت الصويا - 140 جم",
@@ -333,8 +350,8 @@
    "price": 74.5,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 1538,
-   "last_seen": "2026-12-15T17:25:47.045Z",
+   "stock_qty": 1341,
+   "last_seen": "2026-12-16T03:29:07.631Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/e26e935f-504b-4cf8-9e53-f9a111bb5cdc?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -372,8 +389,8 @@
    "price": 10.5,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 4740,
-   "last_seen": "2026-12-15T22:16:00.840Z",
+   "stock_qty": 4564,
+   "last_seen": "2026-12-16T06:27:53.488Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/f1611852-cf8d-44a3-9d16-d685b4ecca72?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -385,8 +402,8 @@
    "price": 11.5,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 3935,
-   "last_seen": "2026-12-15T22:16:05.182Z",
+   "stock_qty": 3979,
+   "last_seen": "2026-12-16T06:27:57.295Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/cc8727d5-e967-448b-bbb7-4c4faf536318?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -424,8 +441,8 @@
    "price": 3.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 9330,
-   "last_seen": "2026-12-15T16:20:18.482Z",
+   "stock_qty": 9183,
+   "last_seen": "2026-12-16T06:27:25.217Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/0a7f4bd0-af27-4d40-9411-9d1fae21c23d?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -440,6 +457,123 @@
    "stock_qty": 1500,
    "last_seen": "2026-12-15T17:19:16.515Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/87c56ae6-d819-4b1d-9a54-3e61c0043613?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "ed998e73-9a0b-413d-99c0-b391be754c2f",
+   "title": "Greenland - Feta Creamy Cheese - 250g",
+   "title_ar": "جبن فيتا كريمي Greenland - 250غ",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/2/0/206824.jpg",
+   "price": 26.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 29997,
+   "last_seen": "2026-12-16T06:28:40.738Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/62c08c02-e064-4217-9b71-af2ed6e6be3e?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "8f8ed815-0b0a-4d70-af07-955a7eac8f90",
+   "title": "Greenland Feta Light Cheese- 500 Gm",
+   "title_ar": "جبنة فيتا لايت من جرينلاند - 500 جم",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/1/110709.jpg",
+   "price": 48.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 19998,
+   "last_seen": "2026-12-16T06:29:21.610Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/012ef694-38ae-44a4-a158-f8cc30400855?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "15bd772b-8017-437d-9473-41a40b9423ec",
+   "title": "Greenland - Istanboli Cheese - 250g",
+   "title_ar": "جرين لاند - جبنة إسطنبولي - 250 جم",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/1/110712.jpg",
+   "price": 27.5,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 19998,
+   "last_seen": "2026-12-16T06:28:44.133Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/bee55b13-b853-4065-a7fa-0e2306b40582?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "3cdb2401-6ce5-453f-8a36-d1d6076dc658",
+   "title": "Greenland - Istanboli Cheese - 500g",
+   "title_ar": "جرين لاند - جبنة إسطنبولي - 500g",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/1/110713.jpg",
+   "price": 50.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 9992,
+   "last_seen": "2026-12-16T03:26:52.807Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/ebb373d4-e531-4ca7-9384-4cbc82235522?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "6abe4e74-b472-43dd-b548-7e69ac7bbee3",
+   "title": "Greenland - Feta Creamy Cheese - 500g",
+   "title_ar": "جرين لاند - جبنة فيتا كريمي - 500g",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/2/0/206823.jpg",
+   "price": 50.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 19998,
+   "last_seen": "2026-12-16T03:26:52.807Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/7393ec2e-001f-4172-9a2f-b4b19c769c54?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "bf3fc60d-f775-4992-825e-a36cee0db85c",
+   "title": "Greenland - Mozzarella Cheese Sticks - 200g",
+   "title_ar": "جرينلاند - أصابع جبنة موتزاريل - 200g",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/2/1/216778.jpg",
+   "price": 60.5,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 29997,
+   "last_seen": "2026-12-16T03:27:55.398Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/44ebab79-66d8-439e-b910-8d72cedd4f03?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "94ceda7e-0629-455d-a7ea-9e0df22bc993",
+   "title": "Greenland - Cheddar Cheese - 400g",
+   "title_ar": "جرينلاند - جبن شيدر - 400غ",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/6/169777.jpg",
+   "price": 53.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 19998,
+   "last_seen": "2026-12-16T03:27:08.212Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/4baddaa6-7d52-46e3-a091-9c7482609afe?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "1ccf0b71-9246-4475-8d07-4eac0da9a501",
+   "title": "Greenland - Feta Cheese - 250g",
+   "title_ar": "جرينلاند - جبنة فيتا - 250جم",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/1/110707.jpg",
+   "price": 27.5,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 9999,
+   "last_seen": "2026-12-16T06:28:44.133Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/f082eec1-65e1-4f36-ba60-8cc74f16804a?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "d41aa2d8-1693-4b12-9a74-85f469bd05c1",
+   "title": "Greenland - Feta Light Cheese - 250g",
+   "title_ar": "جرينلاند - جبنة فيتا لايت - 250 جم",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/2/0/206825.jpg",
+   "price": 29.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 29997,
+   "last_seen": "2026-12-16T06:28:46.783Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/9ed5a433-06e4-4ad0-babc-923ae984b46b?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "c273a450-70de-40fa-aa5d-9c0dcfe044c2",
@@ -554,8 +688,8 @@
    "price": 4.5,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 12510,
-   "last_seen": "2026-12-15T16:20:18.482Z",
+   "stock_qty": 12386,
+   "last_seen": "2026-12-16T06:27:25.217Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/a5fd8ffb-f5d3-4a48-a904-c70c2f87c9e1?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -567,8 +701,8 @@
    "price": 5.25,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 1418,
-   "last_seen": "2026-12-15T16:20:22.446Z",
+   "stock_qty": 1415,
+   "last_seen": "2026-12-16T06:27:28.013Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/6b4e4479-0cb4-4bda-828a-41520ff3b093?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -593,8 +727,8 @@
    "price": 5.5,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 8658,
-   "last_seen": "2026-12-15T16:20:22.446Z",
+   "stock_qty": 8554,
+   "last_seen": "2026-12-16T06:27:28.013Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/adb50802-27a9-40a3-a630-effd73b433a4?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -606,8 +740,8 @@
    "price": 5.25,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 2202,
-   "last_seen": "2026-12-15T16:20:22.446Z",
+   "stock_qty": 2177,
+   "last_seen": "2026-12-16T06:27:28.013Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/075aecee-3ec6-4d45-8be9-1da740465e57?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1127,7 +1261,7 @@
    "advertised_price": null,
    "in_stock": true,
    "stock_qty": 477,
-   "last_seen": "2026-12-15T22:17:39.124Z",
+   "last_seen": "2026-12-16T06:28:34.101Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/31474725-789c-4f0b-b88b-ff3060416061?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1139,8 +1273,8 @@
    "price": 30.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 286,
-   "last_seen": "2026-12-15T22:18:16.904Z",
+   "stock_qty": 284,
+   "last_seen": "2026-12-16T06:28:50.156Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/0cd4dcdd-6474-4229-86c2-828f778185b2?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1153,7 +1287,7 @@
    "advertised_price": null,
    "in_stock": true,
    "stock_qty": 379,
-   "last_seen": "2026-12-15T22:18:16.904Z",
+   "last_seen": "2026-12-16T06:28:50.156Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/78f69ea8-8d86-4401-9738-63bd5bcfa54a?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1165,8 +1299,8 @@
    "price": 30.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 289,
-   "last_seen": "2026-12-15T22:18:16.904Z",
+   "stock_qty": 288,
+   "last_seen": "2026-12-16T06:28:50.156Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/dd7b588e-23d1-478c-b191-1ca4387012e6?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1178,8 +1312,8 @@
    "price": 30.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 283,
-   "last_seen": "2026-12-15T22:18:16.876Z",
+   "stock_qty": 281,
+   "last_seen": "2026-12-16T06:28:48.365Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/a639ad54-9049-470a-ab9b-29110092c470?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1204,8 +1338,8 @@
    "price": 9.5,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 9552,
-   "last_seen": "2026-12-15T22:15:43.932Z",
+   "stock_qty": 9560,
+   "last_seen": "2026-12-16T06:27:35.739Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/5f716c5d-4909-4181-bb84-34371a7d965c?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1218,7 +1352,7 @@
    "advertised_price": null,
    "in_stock": true,
    "stock_qty": 341,
-   "last_seen": "2026-12-15T22:16:24.588Z",
+   "last_seen": "2026-12-16T06:28:03.900Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/cfc35dd0-4b78-4c3d-892a-f46b94ecc330?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1230,8 +1364,8 @@
    "price": 14.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 7485,
-   "last_seen": "2026-12-15T22:16:32.518Z",
+   "stock_qty": 7429,
+   "last_seen": "2026-12-16T06:28:08.872Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/9a06821c-9e4a-46a1-98c7-5383a2667c91?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1243,8 +1377,8 @@
    "price": 14.5,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 445,
-   "last_seen": "2026-12-15T22:16:28.519Z",
+   "stock_qty": 433,
+   "last_seen": "2026-12-16T06:28:06.712Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/35c70d19-314f-4c31-8d7d-319b3767070e?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1257,7 +1391,7 @@
    "advertised_price": null,
    "in_stock": true,
    "stock_qty": 293,
-   "last_seen": "2026-12-15T22:16:34.611Z",
+   "last_seen": "2026-12-16T06:28:08.682Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/841712a4-f2ba-45cd-b5fa-4d2660b10aba?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1334,8 +1468,8 @@
    "price": 12.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 12933,
-   "last_seen": "2026-12-15T22:16:10.724Z",
+   "stock_qty": 12739,
+   "last_seen": "2026-12-16T06:27:59.788Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/13647a20-6bc5-4c52-9602-fcd7e473177a?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1451,8 +1585,8 @@
    "price": 9.75,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 636,
-   "last_seen": "2026-12-15T22:15:46.063Z",
+   "stock_qty": 630,
+   "last_seen": "2026-12-16T06:27:35.512Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/8836b129-63c3-42a7-89a5-8468a10d07a4?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
@@ -1646,8 +1780,8 @@
    "price": 9.95,
    "advertised_price": null,
    "in_stock": true,
-   "stock_qty": 21669,
-   "last_seen": "2026-12-15T22:15:46.164Z",
+   "stock_qty": 21973,
+   "last_seen": "2026-12-16T06:27:35.739Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/80a5ecd3-4a3f-491a-ac5c-1ff780704ff3?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
