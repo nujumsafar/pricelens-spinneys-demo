@@ -1,9 +1,10 @@
 {
- "generated_at": "2026-12-16T06:34:47Z",
+ "generated_at": "2026-12-16T06:49:22Z",
  "store": "Spinneys",
  "terms": [
   "Americana",
   "Ariel",
+  "Bref",
   "Cadbury",
   "Chipsy",
   "Coca-Cola",
@@ -19,6 +20,24 @@
   "Pepsi",
   "Persil",
   "Rainbow",
+  "baby wipes",
+  "bleach",
+  "butter",
+  "chips",
+  "chocolate bar",
+  "corn flakes",
+  "diapers",
+  "floor cleaner",
+  "frozen chicken",
+  "frozen vegetables",
+  "ice cream",
+  "kitchen towels",
+  "laundry detergent",
+  "olive oil",
+  "shampoo",
+  "spaghetti",
+  "toilet paper",
+  "yogurt",
   "أرز",
   "بيض",
   "جبنة",
@@ -199,6 +218,19 @@
    "link": "https://pricelens.store/api/v1/affiliate/go/d08176ee-a3dc-46c6-88ab-8c4c7a2e4b85?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
+   "id": "82cc1316-c2d1-452c-a4f8-bb612717149a",
+   "title": "Ice Cream Bulk Lotus",
+   "title_ar": "آيس كريم بولك لوتس",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/4/146173.jpg",
+   "price": 118,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 12,
+   "last_seen": "2026-12-16T04:14:22.523Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/265d5048-28c5-41c1-8025-15ad206a2909?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
    "id": "92bffdbf-9059-4c28-8853-81d028fea21b",
    "title": "ABO ELSEED - RED TUNA  -  130G",
    "title_ar": "أبو السيد - تونة حمراء - 130 جرام",
@@ -210,6 +242,19 @@
    "stock_qty": 49994,
    "last_seen": "2026-12-15T16:23:17.753Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/5bab61c0-3e13-44ba-8cbf-2a66ed0a337f?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "738693eb-e938-4f25-aa11-5e88575bff74",
+   "title": "White - 2KITCHEN Towels - 240pc",
+   "title_ar": "أبيض - مناشف 2كيتشن - 240 قطعة",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/6/1/61ieetpqmnl.jpg",
+   "price": 109.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 301,
+   "last_seen": "2026-12-16T04:13:45.075Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/56991526-b1f0-4ffe-a3b9-214f4ed29bed?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "830ae09e-d138-4cc1-8742-165123978dde",
@@ -277,6 +322,32 @@
    "link": "https://pricelens.store/api/v1/affiliate/go/f28f0d8c-a137-410b-9d51-d60fde0b8295?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
+   "id": "b706198a-a05c-4ab3-b823-70d7b5e64b83",
+   "title": "Cocoa Lovers Crispy Chocolate Bar With Biscuits, Caramel & Cocoa - 40 Gr",
+   "title_ar": "بار شوكولاتة مقرمش لعشاق الكاكاو مع بسكويت، كراميل وكاكاو - 40 غ",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/4/344585_1.jpg",
+   "price": 21.75,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 554,
+   "last_seen": "2026-12-16T06:47:05.744Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/f96902b6-091a-491a-b2b3-5c21961bd205?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "2dc18aff-8648-4e91-b489-de1c2520a231",
+   "title": "Bahi Laundry Detergent Powder Lavender Breeze Scent Normal & Top Load",
+   "title_ar": "باهي مسحوق غسيل الملابس برائحة نسيم اللافندر للغسالات العادية وفوق الأوتوماتيك",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/7/2/72d03781-1e46-4b8d-ac9a-4f19300f707b3a644327c9484fdf646f7b28f970c49d_dsc_0148_2rcv9f35qxkypec2.jpg",
+   "price": 119.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 210,
+   "last_seen": "2026-12-16T05:20:34.057Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/28b74ce6-22f5-4f14-8acc-00c5b55ba5b5?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
    "id": "3ec2f0d2-fb36-42ab-9cfe-e8e8bb0da18a",
    "title": "Crystal Refined Sunflower Oil Spray Bottle - Cholesterol Free - 200 Ml",
    "title_ar": "بخاخ زيت عباد الشمس المكرر من كريستال - خالٍ من الكوليسترول - 200 مل",
@@ -327,6 +398,19 @@
    "stock_qty": 102,
    "last_seen": "2026-12-15T16:20:16.848Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/f7237a5b-d7f3-40bf-a3f0-445b797fdedf?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "7f0e24fd-7db0-4be5-97bd-e5aef6183946",
+   "title": "Silo Foods Wheat Cookies With Chocolate Chips - 2 Per Pack",
+   "title_ar": "بسكويت القمح من Silo Foods مع رقائق الشوكولاتة - 2 في العبوة",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/1/414930_1.jpg",
+   "price": 6.5,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 1,
+   "last_seen": "2026-12-16T06:45:07.257Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/9f00fd91-eb74-4d46-96f2-6283a0caf34a?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "8ca5db29-152c-48cf-83c0-582fb1210033",
@@ -418,6 +502,19 @@
    "stock_qty": 1400,
    "last_seen": "2026-12-15T22:15:54.296Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/45de08a6-0641-4514-9db8-78a168a9a2e6?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "9f9e164e-f572-40d6-a0cb-9519b329a926",
+   "title": "BIG - POTATO CHIPS WITH KABAB   - 63-73G",
+   "title_ar": "بيج - شيبس بطاطس بالكباب - 63-73 جرام",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/4/447903_k8ahome9nishlod5.jpg",
+   "price": 10,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 1321,
+   "last_seen": "2026-12-16T06:45:27.686Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/45168cfa-3805-49a8-b49d-dc64c528ebb8?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "31121f1f-07d4-4ed7-b35c-3a9877a6eaa9",
@@ -719,6 +816,32 @@
    "link": "https://pricelens.store/api/v1/affiliate/go/82a5e68f-a35c-408b-a6fc-f93d8a4d0c9a?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
+   "id": "885759ab-7595-48f2-b8ec-4ec4d0c852f3",
+   "title": "Koki Whole Frozen Chicken 1200 - 1300G - 1 Pcs",
+   "title_ar": "دجاج مجمد كامل كوكي 1200 - 1300G - قطعة واحدة",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/q/u/qugfapq_mjlf6vodedicio8w.jpeg",
+   "price": 233.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 698,
+   "last_seen": "2026-12-16T05:13:50.910Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/be6bebad-0fe4-4fd7-90e4-7ee16d6aa9a1?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "8ccd07b2-0660-44b5-9b24-307f5f6905d5",
+   "title": "Koki Whole Frozen Chicken 950 - 1000G - 1 Pc",
+   "title_ar": "دجاج مجمد كامل كوكي 950 - 1000G - قطعة واحدة",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/1/111536.jpg",
+   "price": 171.5,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 236,
+   "last_seen": "2026-12-16T04:17:29.121Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/5a63c945-67b0-4425-8b20-9f83c7514b40?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
    "id": "67ded4ab-85e7-4044-97fb-1718b9e31777",
    "title": "Dreem Orange & Vanilla - 5 g",
    "title_ar": "دريم برتقال وفانيليا - 5 g",
@@ -940,6 +1063,19 @@
    "link": "https://pricelens.store/api/v1/affiliate/go/65b48e88-babe-40cc-a43c-0dea38594b10?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
+   "id": "69a7797a-2783-4722-aad4-93acd4e3de86",
+   "title": "Clorox Colors Liquid Laundry Detergent Flower Fresh Scent - 950 Ml",
+   "title_ar": "سائل غسيل الملابس الملونة من كلوروكس برائحة زهور الفلور فريش - 950 Ml",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/105957_0lxfujnkkyuqxssy.jpg",
+   "price": 67.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 964,
+   "last_seen": "2026-12-16T06:38:50.805Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/19aa07fd-1876-41a5-91a3-3e5a7194a501?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
    "id": "bedaeb1f-043a-40db-9c4d-6b9815c1ad25",
    "title": "Persil Liquid Laundry Detergent For Black & Dark Garments Front Load - 900 Gr",
    "title_ar": "سائل غسيل الملابس للعرايس السوداء والداكنة من برسيل للغسالات الأوتوماتيك - 900 جرام",
@@ -1083,6 +1219,19 @@
    "link": "https://pricelens.store/api/v1/affiliate/go/c77aec05-f0d0-4799-9ade-2b6fb1eb4418?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
+   "id": "9b2f506a-c33b-44f8-a389-fc0cf3cfc934",
+   "title": "Shampoo - 200 Ml",
+   "title_ar": "شامبو - 200 Ml",
+   "brand": "Avens",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/5/451967_hlzyhzl2grleyjya.jpg",
+   "price": 62,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 16,
+   "last_seen": "2026-12-16T06:38:36.752Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/0069aab4-fb43-4650-ac00-8130d533ef37?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
    "id": "c74ff388-399c-4ace-b554-6c04d634dcfa",
    "title": "Safia Tea 21 Slimming Tea Cinnamon Flavor- 50 Bags",
    "title_ar": "شاي صفا 21 للتخسيس بنكهة القرفة - 50 كيس",
@@ -1107,6 +1256,58 @@
    "stock_qty": 139,
    "last_seen": "2026-12-15T17:21:09.670Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/3e5be88f-381d-4a77-97a9-890789c63553?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "d0feb700-e1e8-4d71-b513-6b7ff398b8cb",
+   "title": "Choco Mum Milk Chocolate Bar Filed With Milk Cream - 30G",
+   "title_ar": "شوكولاتة Choco Mum بالحليب محشوة بكريمة الحليب - 30 جرام",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/s/c/screenshot_2024-08-19_101801.png",
+   "price": 19.75,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 332,
+   "last_seen": "2026-12-16T06:46:53.812Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/80d313b5-c549-4000-9557-63945330867e?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "75441e1e-ca38-45cc-97c5-44e1e9f0348c",
+   "title": "Kitkat 2-Fingers Chocolate Bar Raspberry Blast Flavor - 19.5 Gr",
+   "title_ar": "شوكولاتة Kitkat بأصابع 2 بنكهة Raspberry Blast - 19.5 غرام",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/4/346463_satetbeb44kczsu1.png",
+   "price": 18.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 4,
+   "last_seen": "2026-12-16T06:46:48.818Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/0f528a45-c2f7-4c0e-bef5-a8f643471d79?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "3823887d-1633-4038-8a38-6ce83cbd0156",
+   "title": "Choco Mum Milk Chocolate Bar Filed With Coffee Cream - 30G",
+   "title_ar": "شوكولاتة بالحليب من Choco Mum محشوة بكريمة القهوة - 30 جرام",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/e/g/egy_6224002808011.png",
+   "price": 19.75,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 398,
+   "last_seen": "2026-12-16T06:46:53.812Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/00523a29-75c5-446b-abec-5a4d0cb1e0a2?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "207db849-9409-42ed-9d7d-ab743f022206",
+   "title": "Choco Mum Milk Chocolate Bar Filed With Hazelnuts - 30G",
+   "title_ar": "شوكوموم أصابع شوكولاتة الحليب محشوة بالبندق - 30 جم",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/e/g/egy_6224002808028.png",
+   "price": 19.75,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 122,
+   "last_seen": "2026-12-16T06:46:53.812Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/c79238c8-a2dc-41dd-bb28-31995e6c31c3?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "baf3ab4f-5d8d-4078-b1bb-6d6c6841a1f4",
@@ -1224,6 +1425,19 @@
    "stock_qty": 1021,
    "last_seen": "2026-12-15T22:15:40.681Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/0157c75b-c63f-4276-8431-a5fda7d4baf3?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "ea1871c4-ae54-4d45-a375-7f3225a22889",
+   "title": "Fine Touch Kitchen Towels, 2 rolls",
+   "title_ar": "فاين تاتش مناشف مطبخ، 2 لفات",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/u/n/untitled_design_52_.png",
+   "price": 31.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 551,
+   "last_seen": "2026-12-16T06:28:51.584Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/970c0890-c980-47a6-9746-19804ca44429?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "a8027123-3fbb-482a-8126-9ed8b63c5c23",
@@ -1421,6 +1635,71 @@
    "link": "https://pricelens.store/api/v1/affiliate/go/c63798ab-25fc-4349-82a3-e670da0518a1?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
+   "id": "e282ade0-21e0-4bf3-959d-b94f9a351613",
+   "title": "Clorox Colors Regular Liquid Bleach - 475 Ml",
+   "title_ar": "كلوركس للملابس الملونة مبيض سائل عادي - 475 Ml",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/4/144026_dlmjzekkk7fcluuh.jpg",
+   "price": 35.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 520,
+   "last_seen": "2026-12-16T06:28:58.824Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/fcdb4d0a-73fd-4def-8d38-1e95acffe138?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "c211f5f4-5fd5-49df-82d2-4cf576985893",
+   "title": "Clorox Lemon Bleach- 1L",
+   "title_ar": "كلوروكس مبيض بالليمون - 1 لتر",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/105958_p2dvzxrvuelm015b.jpg",
+   "price": 31.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 760,
+   "last_seen": "2026-12-16T06:28:50.156Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/5d539a2b-cd7c-46ed-a052-15b4cf9f1a6b?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "67ada0be-915f-42a7-924e-29870e6d5293",
+   "title": "Clorox Floral Bleach, 1 L",
+   "title_ar": "كلوروكس مبيض زهري، 1 لتر",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/105956_gcyrnjx1i4si9rga.jpg",
+   "price": 31.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 695,
+   "last_seen": "2026-12-16T06:28:51.715Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/1b1a26cc-07c0-47fc-8071-747019bc70f7?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "1d7ee54a-3760-4b60-817f-a1dae1c91a76",
+   "title": "Clorel Cleaning Bleach 4In1 Lemon Scent - 1 Kg",
+   "title_ar": "كلوريل مبيض تنظيف 4In1 برائحة الليمون - 1 كجم",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/105973_1.jpg",
+   "price": 37.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 275,
+   "last_seen": "2026-12-16T06:29:01.498Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/4fba1006-dae2-4db1-9a48-a7f925e2f04f?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "051f262d-e7cb-4864-8bc1-08c8a60de330",
+   "title": "Cornexi Corn Flakes Fruit Rings, 250 g",
+   "title_ar": "كورنكس كورن فليكس فروت رينغز، 250 غ",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/5/354289.jpg",
+   "price": 43.45,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 151,
+   "last_seen": "2026-12-16T06:29:11.114Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/0591f48b-54b8-457e-a736-59a22784f4d9?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
    "id": "29354d2e-08b2-4e03-b63a-4ce10323ac8b",
    "title": "Coca-Cola - Carbonated Drink PET - 300ml",
    "title_ar": "كوكا كولا - مشروب غازي PET - 300 مل",
@@ -1458,6 +1737,19 @@
    "stock_qty": 5344,
    "last_seen": "2026-12-15T22:16:10.724Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/0109df88-a2bf-4fb0-901e-fe013a85be22?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "e7c26c6c-551a-4506-bfaf-8426fb1c3f6b",
+   "title": "KitKat 2 Fingers Chocolate Bar, 17.7g",
+   "title_ar": "كيت كات أصابع شوكولاتة، 17.7 جم",
+   "brand": "",
+   "image_url": "https://m.media-amazon.com/images/I/61kVeJojNVL._AC_UL320_.jpg",
+   "price": 17.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 8452,
+   "last_seen": "2026-12-16T06:46:44.154Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/d2fc0396-8de6-48a7-80bc-948235350ba2?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "5c9a94f7-9261-4cf3-b601-92428ca53572",
@@ -1499,6 +1791,32 @@
    "link": "https://pricelens.store/api/v1/affiliate/go/4f70e2bc-67c7-4165-8b30-dba3dd3a3a1e?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
+   "id": "70b2f7b1-8fed-43bc-b234-2a9da15bbc0a",
+   "title": "Funday Muffin Cake With Vanilla & Chocolate Chips - 2 Per Pack",
+   "title_ar": "كيك مافين فانداي بالفانيليا ورقائق الشوكولاتة - قطعتان في العبوة",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/7/371107_1.jpg",
+   "price": 9.75,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 992,
+   "last_seen": "2026-12-16T06:45:17.374Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/910d631c-b96a-44c7-93b4-0618e16e7f00?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "8d4e7978-eb33-43b5-8e3c-afb76f811815",
+   "title": "Funday Chocolate Muffin Cake With Chocolate Chips - 2 Per Pack",
+   "title_ar": "كيكة مافن بالشوكولاتة ورقائق الشوكولاتة من فاندي - قطعتان في العبوة",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/7/371113_1.jpg",
+   "price": 9.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 962,
+   "last_seen": "2026-12-16T06:45:20.647Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/3404c7f2-16d1-4f4b-8fe1-c75e98c4f341?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
    "id": "382d72ee-bbe6-4e12-9aac-ecb73b3d971a",
    "title": "KELLOGGS - COCO POPS RICE  - 330G",
    "title_ar": "كيلوجز - كوكو بوبس أرز - 330G",
@@ -1523,6 +1841,58 @@
    "stock_qty": 188,
    "last_seen": "2026-12-15T17:21:09.717Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/1990c4f5-889b-4828-a020-76d7e8d66b3b?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "e12c6827-90f1-4f66-8001-2b7b7ff5f08e",
+   "title": "LINO - CORNFLAKES W/CHOCOLATE PUFFS - 375G",
+   "title_ar": "لينو - كورن فليكس مع كرات الشوكولاتة - 375 جم",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/6/362713_k9zashddmbgd0dtj.png",
+   "price": 101.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 88,
+   "last_seen": "2026-12-16T04:13:19.855Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/28efa138-f7f8-4f5b-9706-c69b9ce0f934?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "d3e08baa-723d-489c-8c9a-3bfe67f9f353",
+   "title": "Lino Cornflakes with Chocolate Puffs, 500 g",
+   "title_ar": "لينو كورن فليكس مع قطع شوكولاتة، 500 غ",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/6/362710.jpg",
+   "price": 121.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 79,
+   "last_seen": "2026-12-16T04:14:38.977Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/f0ac4769-401d-4106-a290-892bb1d80eef?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "c2925750-255c-42ac-b7ad-4a748b1e0bd0",
+   "title": "Clorox Original Laundry Bleach - 950 Ml",
+   "title_ar": "مبيض غسيل كلوركس الأصلي - 950 Ml",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/105960_1.jpg",
+   "price": 31.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 753,
+   "last_seen": "2026-12-16T06:28:51.584Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/ed6ce968-8eda-4acd-b982-8eec385a5aed?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "5896a6b2-e8a6-4cfe-b310-2cfaa354cebb",
+   "title": "Clorel Liquid Laundry Bleach For Front Load Lemon Scent - 1 Kg",
+   "title_ar": "مبيض ملابس سائل كلوريل للغسالات الأمامية برائحة الليمون - 1 كغ",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/8/188052_1.jpg",
+   "price": 29.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 569,
+   "last_seen": "2026-12-16T06:28:46.783Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/e0527617-593a-42a4-b77d-26affc567e11?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "e079286a-9d48-47cb-9275-e45198619de8",
@@ -1577,6 +1947,19 @@
    "link": "https://pricelens.store/api/v1/affiliate/go/fa16913d-c915-485d-b1a1-0105f364e112?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
+   "id": "0346471d-15ff-4072-b8b1-0564a4a50f92",
+   "title": "Bahi Laundry Detergent Powder Lavender Breeze Scent For White & Colored Clothes Top Load (20% Off)",
+   "title_ar": "مسحوق مسحوق غسيل الملابس من باهي برائحة نسيم اللافندر للملابس البيضاء والمملونة للغسالات العلوية (خصم 20%)",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/2/c2ae290c-e815-4740-872c-a00d5e7cf8d4a9db5d6cb55ce4c331964efaf98fb770_dsc_0028_a8schcrvww6552da.jpg",
+   "price": 79.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 131,
+   "last_seen": "2026-12-16T06:39:59.108Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/2e13b360-bcbb-4f02-a3ed-469650e35845?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
    "id": "83fe3a48-ceb6-406b-872b-3502ebfa704e",
    "title": "Pepsi - Cola Carbonated Soft Drink NRB Bottle - 250ML",
    "title_ar": "مشروب غازي بيبسي - كولا زجاجة NRB - 250مل",
@@ -1601,6 +1984,32 @@
    "stock_qty": 3,
    "last_seen": "2026-12-15T16:20:31.149Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/d3121167-f8a2-43a3-bca6-bec7b3101b40?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "bdfc618c-ce52-443a-ae31-b11cc7080b46",
+   "title": "Cairo Pasta Spaghetti - 300G",
+   "title_ar": "معكرونة القاهرة سباغيتي - 300غ",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/1/416347_lqq5th044shttcj5.jpg",
+   "price": 12.25,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 121,
+   "last_seen": "2026-12-16T06:27:56.932Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/ca982a19-6e97-4a94-a306-69647c584d52?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "8431b741-10d1-436f-ab0c-cc5dbcc129eb",
+   "title": "Basata Spaghetti Pasta - Artificial Colors Free, Artificial Flavors Free, Preservatives Free - 350 Gr",
+   "title_ar": "معكرونة سباجيتي Basata - خالية من الألوان الصناعية، النكهات الصناعية، المواد الحافظة - 350 غرام",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/9/391892_1.jpg",
+   "price": 12.75,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 369,
+   "last_seen": "2026-12-16T06:27:59.609Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/54bda8e9-0e3f-45c1-9c06-69d022770145?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "72325e90-86a2-4c25-b444-5ba4b43533c9",
@@ -1746,6 +2155,45 @@
    "link": "https://pricelens.store/api/v1/affiliate/go/83740f9b-978d-4e31-80bb-e48f0bd67573?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
+   "id": "aab914fe-f4bd-4699-9fa9-f7507aad61b6",
+   "title": "Romance Kitchen Towels - 6Pc",
+   "title_ar": "مناشف مطبخ Romance - 6 قطع",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/2/425212_oahiz4ycopgi7pxk.jpg",
+   "price": 85.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 178,
+   "last_seen": "2026-12-16T06:40:11.206Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/87ffa4c7-c64d-4e62-87fd-eb5acf863aab?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "b3808b4f-d533-4409-b538-eff5c28b5f33",
+   "title": "Zeina Kitchen Towels Trio 2 Roll",
+   "title_ar": "مناشف مطبخ زينا تريو 2 رول",
+   "brand": "",
+   "image_url": "https://gourmetegypt.com/media/catalog/product/6/2/6223001241775.jpg?optimize=high&bg-color=255,255,255&fit=bounds&height=&width=",
+   "price": 44.52,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 513,
+   "last_seen": "2026-12-16T06:29:12.456Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/7b5b6d8e-895e-4c61-8878-b845bb09a00c?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "8f672d4a-533a-4f31-90a0-08129e0b32d5",
+   "title": "Floor Cleaner - Winter Ice Scent - 1.8 Liter",
+   "title_ar": "منظف الأرضيات - رائحة الثلج الشتوي - 1.8 لتر",
+   "brand": "Maxell",
+   "image_url": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/37/604122/1.jpg?1253",
+   "price": 119.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 118,
+   "last_seen": "2026-12-16T04:14:24.606Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/8c37106a-cc42-4795-a457-45f22c4437fe?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
    "id": "6b5b68ac-1ba9-4879-a98b-3027c56a7651",
    "title": "Mora Milk Powder Full Fat - 15G",
    "title_ar": "مورا حليب مجفف كامل الدسم - 15 جم",
@@ -1783,6 +2231,32 @@
    "stock_qty": 21973,
    "last_seen": "2026-12-16T06:27:35.739Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/80a5ecd3-4a3f-491a-ac5c-1ff780704ff3?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "d838547c-7811-416d-a839-4e2c5b250e70",
+   "title": "Nestle Gold Wholegrain Corn Flakes - Artificial Colors Free, Artificial Flavors Free",
+   "title_ar": "نسبريسو جولد رقائق الذرة الكاملة – خالية من الألوان الصناعية، خالية من النكهات الصناعية",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/8/d/8d1cf55d-2a07-47ef-b00f-f03a4c8e442c43f3f59048f0da243eba68615ca3559f_5900020039316_1_jppm81sofvigcsxr.jpg",
+   "price": 131.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 102,
+   "last_seen": "2026-12-16T04:15:20.243Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/16d82e98-38d1-4ac1-b32c-e5f8e2ef78f1?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "c103964f-ddad-4f93-b4c9-a8284772bd33",
+   "title": "NESTLE - FITNESS OAT BISCUIT WITH CHOCOLATE CHIPS - 30G",
+   "title_ar": "نستله - بسكويت فيتنس شوفان بقطع الشوكولاتة - 30غ",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/5/450303_fbwss3wheqjt2b29.jpg",
+   "price": 9.5,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 6470,
+   "last_seen": "2026-12-16T06:45:17.374Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/a828b0b5-aa0c-4125-a559-3cdcca28d13e?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "4266266b-27cb-478a-b37e-49a0b7120ebf",
@@ -1835,6 +2309,19 @@
    "stock_qty": 79,
    "last_seen": "2026-12-15T16:20:20.465Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/f951eeb5-da5c-4078-ad84-5684191c05da?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "1347e198-00c7-496f-bd55-d77e65c63a55",
+   "title": "HAPPIES - BABY DIAPERS NEWBORN  - 60",
+   "title_ar": "هابيز - حفاضات أطفال حديثي الولادة - 60",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/6/8/6810b51850fa53d8c8c59a63_1s1exabgzpbc4paq.jpg",
+   "price": 274,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 41,
+   "last_seen": "2026-12-16T05:19:14.059Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/151682d2-054d-4efc-9ec7-454cf2c8c3fd?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "66300930-1f3a-488f-ac5b-f9c43081bb5d",
