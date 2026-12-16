@@ -1,17 +1,30 @@
 {
- "generated_at": "2026-12-16T07:41:18Z",
+ "generated_at": "2026-12-16T10:30:01Z",
  "store": "Spinneys",
  "terms": [
-  "زيت",
-  "سمنة",
-  "شاي",
-  "صابون",
-  "عسل",
-  "عصير",
-  "قهوة",
-  "مياه"
+  "بطاطس",
+  "تونة",
+  "سمك",
+  "فراخ",
+  "لحمة",
+  "مسحوق",
+  "مناديل",
+  "منظف"
  ],
  "items": [
+  {
+   "id": "d6c6fba7-f529-46a7-8e97-e177cd5d6c7a",
+   "title": "Al Kamar Tuna Shrdded Chili - 140G",
+   "title_ar": "Al Kamar تونة مفرومة حارة - 140 جرام",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/2/421130_hom0jjjwr6hkeird.jpg",
+   "price": 36.45,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 471,
+   "last_seen": "2026-12-16T09:27:11.608Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/1749fb92-c25c-4c8a-ad76-ac3d7ea33547?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
   {
    "id": "6b98a8e9-0981-4c2a-9404-39830a4f998d",
    "title": "Alasdekaa - Buffalo Ghee Natural - 425g",
@@ -533,6 +546,19 @@
    "link": "https://pricelens.store/api/v1/affiliate/go/0a7f4bd0-af27-4d40-9411-9d1fae21c23d?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
+   "id": "9ee66f08-832f-4e67-a6ec-589c1ece513d",
+   "title": "Dolphin Tuna Shredded - 140 Gr",
+   "title_ar": "تونة دولفين مفتتة - 140 غرام",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/1/412442.jpg",
+   "price": 45.75,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 1146,
+   "last_seen": "2026-12-16T09:28:11.974Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/6665b936-fc0b-4abb-823d-7439ed8323b6?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
    "id": "683cd0bd-d735-461d-85c3-b9ca8516b043",
    "title": "Sunshine Express Tuna - Shredded- 95 Gm",
    "title_ar": "تونة سانشاين اكسبرس - مفتتة - 95 جم",
@@ -962,6 +988,19 @@
    "link": "https://pricelens.store/api/v1/affiliate/go/1f891afc-6519-4cc5-86c8-8567cb65c692?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
+   "id": "7654a215-b71b-41e3-b40d-ab4b9d7faffa",
+   "title": "Mario Spicy Tuna Flakes - 150G",
+   "title_ar": "رقائق تونة حارة Mario - 150غ",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/2/1/219675_5hkqem1ou2zoig5s.jpg",
+   "price": 37.95,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 1315,
+   "last_seen": "2026-12-16T09:27:20.159Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/8be491b9-c606-414f-931c-561aae89bef8?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
    "id": "9ab6aa7a-f4de-461f-83cb-3f19bd356b3f",
    "title": "Rawaby keshta ghee 1.5 kg",
    "title_ar": "روابي سمنة قشطة 1.5 kg",
@@ -1116,6 +1155,19 @@
    "stock_qty": 554,
    "last_seen": "2026-12-15T17:58:52.312Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/dcf714c3-9129-4a0c-bb4c-655282824aa7?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "d39b196f-58da-4260-981c-e839d4f762f3",
+   "title": "Stream Tuna Shredded Spicy - 140G",
+   "title_ar": "ستريم تونة مفتتة حارة - 140G",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/4/3/439972_sg1e9uao7ptg5ttw.jpg",
+   "price": 38.45,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 237,
+   "last_seen": "2026-12-16T09:27:21.901Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/7560ec3f-5dcd-43a5-b032-6df046ad8037?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "377747e0-df67-4085-902e-a4f2c25c3053",
