@@ -1,9 +1,12 @@
 {
- "generated_at": "2026-12-18T01:30:54Z",
+ "generated_at": "2026-12-21T01:55:36Z",
  "store": "Spinneys",
  "terms": [
-  "Fine",
-  "Persil"
+  "Biscomisr",
+  "Cerelac",
+  "Johnson",
+  "Molto",
+  "Sunny"
  ],
  "items": [
   {
@@ -2332,6 +2335,19 @@
    "stock_qty": 6148,
    "last_seen": "2026-12-15T16:22:35.221Z",
    "link": "https://pricelens.store/api/v1/affiliate/go/d8872ebf-c8d5-4656-b755-d6232793bb2a?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
+  },
+  {
+   "id": "a9e43b20-3074-4888-b9c8-058f27eacd04",
+   "title": "Molto Magnum Mini Crossient With Chocolate - 94G",
+   "title_ar": "مولتو ماغنم ميني كرواسو بالشيكولاتة - 94G",
+   "brand": "",
+   "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/7/378326_1.jpg",
+   "price": 15,
+   "advertised_price": null,
+   "in_stock": true,
+   "stock_qty": 2770,
+   "last_seen": "2026-12-21T01:18:33.761Z",
+   "link": "https://pricelens.store/api/v1/affiliate/go/ba9c6fd0-118c-42e4-bbd8-5232c2e343ab?k=113e3ccb-4ded-45d3-8d90-fba181f864f8"
   },
   {
    "id": "f14ec046-85d1-4a17-8bbe-a18096b51b34",
